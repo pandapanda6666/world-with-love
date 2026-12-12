@@ -350,7 +350,7 @@
                 <a href="#animal-rights" data-i18n="navAnimalRights">溫柔推廣動物權利</a>
                 <a href="#animal-protection" data-i18n="navAnimalProtect">動物保護與救援</a>
                 <a href="#kindness-wall" data-i18n="navWall">暖心留言牆</a>
-                <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" style="color:var(--accent-warm);" data-i18n="navTfa">為牠們想官網</a>
+                <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" style="color:var(--accent-warm);" data-i18n="navTfa">為牠們想官網</a>
                 <button type="button" class="btn-lang" onclick="toggleLang()" id="langBtn">English</button>
             </nav>
         </div>
@@ -368,7 +368,7 @@
                     </p>
                     <div class="cta-row">
                         <a href="#human-support" class="btn-primary" data-i18n="heroCtaHuman">尋找心理輔導與求助專線</a>
-                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm" data-i18n="heroCtaTfa">前往「為牠們想」動物權利官網</a>
+                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm cross-site-link" data-i18n="heroCtaTfa">前往「為牠們想」動物權利官網</a>
                     </div>
                 </div>
                 <aside class="hero-card">
@@ -492,7 +492,7 @@
                         </p>
                     </div>
                     <div style="display:flex; justify-content:flex-end; flex-wrap:wrap; gap:10px;">
-                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm" style="background:#FAF6EE; color:#214E3A;" data-i18n="tfaBannerBtn">
+                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm cross-site-link" style="background:#FAF6EE; color:#214E3A;" data-i18n="tfaBannerBtn">
                             前往「為牠們想」官網
                         </a>
                     </div>
@@ -553,11 +553,11 @@
                     <form class="card" onsubmit="submitWarmNote(event)">
                         <div>
                             <label style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;" data-i18n="wNameLabel">署名或暱稱</label>
-                            <input type="text" id="warmName" class="form-input" required placeholder="例如：一位路過的朋友">
+                            <input type="text" id="warmName" class="form-input" required placeholder="例如：一位路過的朋友" data-i18n-placeholder="phWarmName">
                         </div>
                         <div>
                             <label style="display:block; font-size:13px; font-weight:700; margin-bottom:6px;" data-i18n="wMsgLabel">想說的一句溫暖的話</label>
-                            <textarea id="warmMessage" rows="4" class="form-input" required placeholder="例如：辛苦了，你值得被溫柔以待；願所有動物也都能自由平安。"></textarea>
+                            <textarea id="warmMessage" rows="4" class="form-input" required placeholder="例如：辛苦了，你值得被溫柔以待；願所有動物也都能自由平安。" data-i18n-placeholder="phWarmMessage"></textarea>
                         </div>
                         <button type="submit" class="btn-primary" style="border:none; cursor:pointer; justify-content:center;" data-i18n="wSubmitBtn">送出溫暖支持</button>
                     </form>
@@ -593,10 +593,10 @@
                 <div>
                     <div class="footer-title" data-i18n="fLinks">理念連結與友站</div>
                     <ul class="footer-links">
-                        <li><a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener">為牠們想（動物權利官網）</a></li>
-                        <li><a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener">PandaPanda 官方總站</a></li>
-                        <li><a href="./sitemap.xml">網站地圖 Sitemap</a></li>
-                        <li><a href="./robots.txt">搜尋引擎爬蟲規範</a></li>
+                        <li><a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkTfa">為牠們想（動物權利官網）</a></li>
+                        <li><a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkPanda">PandaPanda 官方總站</a></li>
+                        <li><a href="./sitemap.xml" data-i18n="fLinkSitemap">網站地圖 Sitemap</a></li>
+                        <li><a href="./robots.txt" data-i18n="fLinkRobots">搜尋引擎爬蟲規範</a></li>
                     </ul>
                 </div>
             </div>
@@ -627,7 +627,64 @@
                 heroTitle: '當世界少一點傷害，就會多一點愛。',
                 heroDesc: '無論你現在正經歷情緒低潮、校園或職場霸凌、家庭暴力或歧視對待，你都不必獨自承受。我們在這裡為你整理最即時可靠的心理輔導資源；同時，也邀請你把這份溫柔延伸到不會說話的非人類動物身上——不傷害、不強迫，讓世界對每個生命都多一分善意。',
                 heroCtaHuman: '尋找心理輔導與求助專線',
-                heroCtaTfa: '前往「為牠們想」動物權利官網'
+                heroCtaTfa: '前往「為牠們想」動物權利官網',
+                heroCardTitle: '在這裡，你可以找到',
+                heroCardItem1: '24 小時免費心理輔導、反霸凌與反暴力求助專線',
+                heroCardItem2: '以溫暖視角認識動物權利、物種歧視與不傷害的倫理',
+                heroCardItem3: '遇見傷害動物或受虐情況時的 1959 通報與救傷管道',
+                heroCardItem4: '匿名寫下給自己、給他人與給動物們的一句暖心支持',
+                sec1Tag: 'HUMAN COUNSELING & SUPPORT RESOURCES',
+                sec1Title: '人類心理輔導與反霸凌求助資源',
+                sec1Sub: '如果你或身邊的人正在面對情緒低落、暴力威脅、霸凌或歧視傷害，請讓專業輔導人員陪你走一段。每一通電話都是免費或低門檻的支持。',
+                h1Title: '衛福部安心專線（依舊愛我）',
+                h1Desc: '24 小時全年無休免費心理諮詢服務，當你感到無助、焦慮、想找人說話或陷入人生低谷時，隨時可以撥打。',
+                h2Title: '生命線協談專線',
+                h2Desc: '24 小時傾聽與危機輔導支持，陪伴你整理情緒、度過眼前的難關與壓力。',
+                h3Title: '張老師輔導專線',
+                h3Desc: '提供青少年與成人情緒困擾、人際關係、家庭衝突、學業與自我探索的溫柔陪伴與心理輔導。',
+                h4Title: '113 保護專線（反暴力）',
+                h4Desc: '24 小時家庭暴力、兒童少年保護、性侵害與受暴求助專線。任何暴力與傷害都不該被合理化。',
+                h5Title: '教育部反霸凌專線',
+                h5Desc: '遭遇校園霸凌、排擠、網路嘲笑或歧視傷害時，可撥打 1953 尋求輔導介入與保護機制。',
+                h6Title: '衛生福利部免費心理諮商方案',
+                h6Desc: '提供符合資格的青壯年與學生族群免費心理諮商次數，或可聯繫各縣市社區心理衛生中心預約專業輔導資源。',
+                sec2Tag: 'GENTLE ADVOCACY FOR ANIMAL RIGHTS',
+                sec2Title: '以同樣的同理心，溫柔看見牠們的感受',
+                sec2Sub: '我們反對人類世界中的霸凌、暴力與歧視；而當我們把這份善良再往前推一步，就會看見動物也和我們一樣會恐懼、會疼痛、也渴望自由與被尊重。',
+                ar1Title: '跨越「物種歧視」的溫柔練習',
+                ar1Desc: '哲學家彼得・辛格（Peter Singer）在《動物解放》中提出「物種歧視」（Speciesism）：只因物種不同而忽視牠們的痛苦，就像種族或性別歧視一樣缺乏理由。所有能感受痛苦的生命，都值得被平等考量。',
+                ar2Title: '每個生命都是「生命主體」',
+                ar2Desc: '哲學家湯姆・雷根（Tom Regan）認為，動物和人類一樣是有意識、有記憶與情感的「生命主體」（Subjects-of-a-life），擁有內在價值與不被當成工具、財產或娛樂品的權利。',
+                ar3Title: '從日常減少傷害開始',
+                ar3Desc: '推廣動物權利不一定只能靠激烈指責，更可以是日常中溫柔的選擇：不把動物當成商品買賣、不強制剝奪牠們的自由與生育權、不支持動物表演，並對任何傷害動物的行為溫柔而堅定地說不。',
+                tfaBannerTitle: '深入了解動物權利哲學：為牠們想',
+                tfaBannerDesc: '如果你認同「不應該只是把籠子做大一點，而是應該尊重動物本身的自由與生命權」，歡迎造訪我們的合作理念網站「為牠們想 Think from an animal\'s point of view」，閱讀完整的哲學對照與連署宣言。',
+                tfaBannerBtn: '前往「為牠們想」官網',
+                sec3Tag: 'ANIMAL PROTECTION & RESCUE RESOURCES',
+                sec3Title: '保護動物與救援通報資源',
+                sec3Sub: '當你看見動物遭受虐待、故意傷害、非法捕獸鋏或需要緊急救傷時，以下資源能協助你及時為無法發聲的牠們伸出援手。',
+                ap1Title: '全國動物保護專線',
+                ap1Desc: '24 小時全臺統一動保通報專線，可直接轉接至所在地縣市動物保護主管機關，通報虐待、傷害動物或緊急動物救援。',
+                ap2Title: '台灣防止虐待動物協會 (TSPCA)',
+                ap2Desc: '協助調查不當飼養與動物受虐案件、推動動物保護法修法與生命教育，提供受虐案件通報與民眾諮詢管道。',
+                ap3Title: '野生動物救傷與 110 警政通報',
+                ap3Desc: '若遇見受傷野生動物，可聯繫農業部生物多樣性研究所野生動物急救站或各縣市野鳥學會；若正在發生刻意傷害動物的現行暴力行為，請立即錄影蒐證並撥打 110 與 1959。',
+                sec4Tag: 'WARMTH & ENCOURAGEMENT WALL',
+                sec4Title: '留下給彼此與動物們的一句暖心話',
+                sec4Sub: '一句溫柔的支持，可能正好接住正在撐著某個難關的人，也能為守護動物權利匯聚更多善意。',
+                wNameLabel: '署名或暱稱',
+                wMsgLabel: '想說的一句溫暖的話',
+                wSubmitBtn: '送出溫暖支持',
+                wListTitle: '來自世界各地的善意紀錄',
+                phWarmName: '例如：一位路過的朋友',
+                phWarmMessage: '例如：辛苦了，你值得被溫柔以待；願所有動物也都能自由平安。',
+                footerDesc: '整合人類心理輔導、反霸凌反暴力支持資源，並以溫柔同理心推廣動物權利與動物保護資源，期盼所有生命都能免於恐懼與傷害。',
+                fResources: '緊急與輔導專線',
+                fLinks: '理念連結與友站',
+                fLinkTfa: '為牠們想（動物權利官網）',
+                fLinkPanda: 'PandaPanda 官方總站',
+                fLinkSitemap: '網站地圖 Sitemap',
+                fLinkRobots: '搜尋引擎爬蟲規範'
             },
             en: {
                 brandName: 'World with Love',
@@ -640,20 +697,109 @@
                 heroTitle: 'Less harm in the world means more room for love.',
                 heroDesc: 'Whether you are navigating emotional distress, bullying, violence, or discrimination, you never have to carry it alone. Explore real counseling resources here, and extend that same gentleness to non-human animals—choosing not to harm, dominate, or exploit.',
                 heroCtaHuman: 'Find Counseling & Hotlines',
-                heroCtaTfa: 'Visit Think For Animals'
+                heroCtaTfa: 'Visit Think For Animals',
+                heroCardTitle: 'What You Can Find Here',
+                heroCardItem1: '24/7 free counseling, anti-bullying, and anti-violence hotlines',
+                heroCardItem2: 'A gentle introduction to Animal Rights, anti-speciesism, and non-harm ethics',
+                heroCardItem3: '1959 animal protection reporting and emergency wildlife rescue channels',
+                heroCardItem4: 'An anonymous kindness wall to leave encouragement for humans and animals',
+                sec1Tag: 'HUMAN COUNSELING & SUPPORT RESOURCES',
+                sec1Title: 'Mental Health Counseling & Anti-Bullying Resources',
+                sec1Sub: 'If you or someone near you is facing emotional overwhelm, violence, bullying, or discrimination, let trained counselors walk beside you. Every call is confidential and supportive.',
+                h1Title: 'MOHW Peace of Mind Hotline',
+                h1Desc: '24/7 free psychological consultation hotline whenever you feel anxious, overwhelmed, or need someone to talk to.',
+                h2Title: 'Lifeline Taiwan Crisis Support',
+                h2Desc: '24/7 crisis listening and emotional support to help you navigate difficult moments and intense pressure.',
+                h3Title: 'Teacher Chang Counseling Hotline',
+                h3Desc: 'Gentle psychological support for youth and adults dealing with relationships, family conflict, study stress, or self-exploration.',
+                h4Title: '113 Protection Hotline (Anti-Violence)',
+                h4Desc: '24/7 domestic violence, child protection, and abuse reporting hotline. No violence or harm should ever be excused.',
+                h5Title: 'Ministry of Education Anti-Bullying Hotline',
+                h5Desc: 'When facing school bullying, exclusion, cyberbullying, or discrimination, call 1953 for counseling and intervention.',
+                h6Title: 'MOHW Free Mental Health Counseling Program',
+                h6Desc: 'Provides subsidized free counseling sessions for eligible youth and young adults, plus local community mental health centers.',
+                sec2Tag: 'GENTLE ADVOCACY FOR ANIMAL RIGHTS',
+                sec2Title: 'Extending the Same Empathy to Non-Human Feelings',
+                sec2Sub: 'We oppose bullying, violence, and discrimination among humans; when we carry that kindness one step further, we see that animals also feel fear, pain, and a longing for freedom.',
+                ar1Title: 'Beyond "Speciesism" with Gentleness',
+                ar1Desc: 'Philosopher Peter Singer identified "Speciesism" in Animal Liberation: ignoring suffering simply because of species is as arbitrary as racism or sexism. Every sentient being deserves equal moral consideration.',
+                ar2Title: 'Every Animal Is a "Subject-of-a-Life"',
+                ar2Desc: 'Philosopher Tom Regan argued that animals are conscious "subjects-of-a-life" with memories, emotions, and inherent value—never mere tools, property, or entertainment.',
+                ar3Title: 'Reducing Harm in Everyday Choices',
+                ar3Desc: 'Advocating for Animal Rights does not require harshness—it can begin with gentle daily choices: refusing to buy or sell animals as commodities, respecting their liberty, and saying no to animal harm.',
+                tfaBannerTitle: 'Explore Abolitionist Animal Rights: Think For Animals',
+                tfaBannerDesc: 'If you agree we should not merely build bigger cages, but respect animals\' freedom and right to life, visit our partner initiative Think from an animal\'s point of view.',
+                tfaBannerBtn: 'Visit Think For Animals',
+                sec3Tag: 'ANIMAL PROTECTION & RESCUE RESOURCES',
+                sec3Title: 'Animal Protection & Emergency Rescue',
+                sec3Sub: 'When you witness animal abuse, intentional harm, illegal traps, or an injured animal needing rescue, these channels help you speak up for them.',
+                ap1Title: 'National Animal Protection Hotline (1959)',
+                ap1Desc: '24/7 unified animal protection hotline connecting directly to local authorities for reporting abuse, cruelty, or urgent rescue.',
+                ap2Title: 'Taiwan SPCA (TSPCA)',
+                ap2Desc: 'Investigates animal cruelty and improper keeping cases, promotes animal protection legislation, and offers public reporting support.',
+                ap3Title: 'Wildlife Rescue & 110 Police Reporting',
+                ap3Desc: 'Contact wildlife rescue centers for injured wild animals; if intentional violence against an animal is actively occurring, record evidence safely and call 110 and 1959.',
+                sec4Tag: 'WARMTH & ENCOURAGEMENT WALL',
+                sec4Title: 'Leave a Kind Word for Humans & Animals',
+                sec4Sub: 'One gentle sentence might hold someone together through a hard day and gather more compassion for Animal Rights.',
+                wNameLabel: 'Name or Alias',
+                wMsgLabel: 'A Warm Message',
+                wSubmitBtn: 'Send Kindness',
+                wListTitle: 'Kind Words from Around the World',
+                phWarmName: 'e.g. A passing friend',
+                phWarmMessage: 'e.g. You are doing your best and deserve kindness; may all animals live freely and safely too.',
+                footerDesc: 'Bringing together human mental health support, anti-bullying resources, and gentle Animal Rights advocacy so every life can live free from fear and harm.',
+                fResources: 'Emergency & Counseling Hotlines',
+                fLinks: 'Related Initiatives & Links',
+                fLinkTfa: 'Think For Animals (Official Site)',
+                fLinkPanda: 'PandaPanda Official Hub',
+                fLinkSitemap: 'XML Sitemap',
+                fLinkRobots: 'Robots.txt Policy'
             }
         };
 
-        function toggleLang() {
-            currentLang = currentLang === 'zh' ? 'en' : 'zh';
+        function normalizeLang(raw) {
+            if (!raw) return 'zh';
+            return String(raw).trim().toLowerCase().startsWith('en') ? 'en' : 'zh';
+        }
+
+        function syncCrossSiteLangLinks() {
+            const targetLang = currentLang === 'en' ? 'en' : 'zh-TW';
+            document.querySelectorAll('a.cross-site-link').forEach(a => {
+                try {
+                    const url = new URL(a.href);
+                    url.searchParams.set('lang', targetLang);
+                    a.href = url.toString();
+                } catch (e) {}
+            });
+        }
+
+        function applyLang(lang, persist = true) {
+            currentLang = normalizeLang(lang);
             document.documentElement.lang = currentLang === 'zh' ? 'zh-Hant' : 'en';
-            document.getElementById('langBtn').textContent = currentLang === 'zh' ? 'English' : '繁體中文';
+            const btn = document.getElementById('langBtn');
+            if (btn) btn.textContent = currentLang === 'zh' ? 'English' : '繁體中文';
             const dict = i18n[currentLang];
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const k = el.getAttribute('data-i18n');
                 if (dict[k]) el.textContent = dict[k];
             });
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const k = el.getAttribute('data-i18n-placeholder');
+                if (dict[k]) el.setAttribute('placeholder', dict[k]);
+            });
+            if (persist) {
+                try {
+                    localStorage.setItem('wwl_lang', currentLang);
+                    localStorage.setItem('preferred_language', currentLang === 'en' ? 'en' : 'zh-TW');
+                } catch (e) {}
+            }
+            syncCrossSiteLangLinks();
             renderStats();
+        }
+
+        function toggleLang() {
+            applyLang(currentLang === 'zh' ? 'en' : 'zh', true);
         }
 
         function escapeHtml(str) {
@@ -760,7 +906,21 @@
             });
         }
 
-        renderStats();
+        (function initInitialLang() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const paramLang = urlParams.get('lang');
+            if (paramLang) {
+                applyLang(paramLang, true);
+            } else {
+                const stored = localStorage.getItem('preferred_language') || localStorage.getItem('wwl_lang');
+                if (stored) {
+                    applyLang(stored, false);
+                } else {
+                    syncCrossSiteLangLinks();
+                    renderStats();
+                }
+            }
+        })();
         renderWarmNotes();
         initCloudNotes();
     </script>
