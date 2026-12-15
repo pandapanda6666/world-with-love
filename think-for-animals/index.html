@@ -1,0 +1,2708 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>為牠們想 Think from an animal's point of view | 動物權利官方運動網站</title>
+    <meta name="description" content="「為牠們想 Think from an animal's point of view」動物權利官方運動網站。受彼得・辛格（Peter Singer）反對物種歧視與湯姆・雷根（Tom Regan）動物權利哲學啟發，反對傷害動物、拒絕飼養與所有權、捍衛自由權與生育權，反對一切非捕食用途的獵殺、暴力與歧視傷害。">
+    <meta name="keywords" content="為牠們想, Think from an animal's point of view, 動物, 動物權利, 動物權, 非人類動物, 彼得辛格, Peter Singer, 湯姆雷根, Tom Regan, 動物解放, 傷害動物, 虐待動物, 物種歧視, 歧視傷害, 霸凌, 暴力, 輔導, 輔導資源, 歧視, 非動物福利, 拒絕飼養, 拒絕所有權, 生育權, 自由權, 反對非捕食獵殺, 廢除論動物權, 動物保護, 動保資源, 世界有愛, Animal Rights, Abolitionist Approach, TFAV">
+    <meta name="author" content="為牠們想 Think from an animal's point of view 運動組織">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://world-with-love.vercel.app/think-for-animals/">
+    <script>
+    (function() {
+        var h = window.location.hostname;
+        var sp = new URLSearchParams(window.location.search);
+        var isBot = /bot|googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot/i.test(navigator.userAgent || '');
+        if (h === 'pandapanda6666.github.io' && !sp.has('stay') && !sp.has('legacy') && !isBot) {
+            window.location.replace('https://think-for-animals.vercel.app/' + window.location.search + window.location.hash);
+        }
+    })();
+    </script>
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="為牠們想 Think from an animal's point of view">
+    <meta property="og:title" content="為牠們想 Think from an animal's point of view | 動物權利官方運動網站">
+    <meta property="og:description" content="不是優化籠子，而是拆毀籠子。以哲學動物權利為核心，主張拒絕飼養、不剝奪生育權與自由權、反對非捕食用途的獵殺。">
+    <meta property="og:url" content="https://think-for-animals.vercel.app/">
+    <meta property="og:image" content="https://world-with-love.vercel.app/think-for-animals/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="為牠們想 Think from an animal's point of view">
+    <meta name="twitter:description" content="Animal Rights, not Animal Welfare. Rejecting ownership, captivity, reproductive control, and non-predation killing.">
+    <meta name="twitter:image" content="https://world-with-love.vercel.app/think-for-animals/og-image.png">
+
+    <!-- Favicons & Icons -->
+    <link rel="icon" type="image/svg+xml" href="./logo.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="./favicon-48x48.png">
+    <link rel="apple-touch-icon" sizes="192x192" href="./logo-192.png">
+    <meta name="theme-color" content="#000000">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://think-for-animals.vercel.app/#organization",
+          "name": "為牠們想 Think from an animal's point of view",
+          "alternateName": ["TFAV", "Think from an animal's point of view Movement", "為牠們想動物權利運動"],
+          "url": "https://think-for-animals.vercel.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://world-with-love.vercel.app/think-for-animals/logo-512.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "立足哲學動物權利而非動物福利，主張拒絕飼養、不剝奪生育權與自由權、反對非捕食用途獵殺的倡議組織。",
+          "foundingDate": "2026",
+          "sameAs": [
+            "https://github.com/pandapanda6666/think-for-animals"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://think-for-animals.vercel.app/#website",
+          "url": "https://think-for-animals.vercel.app/",
+          "name": "為牠們想 Think from an animal's point of view 官方運動網站",
+          "publisher": {
+            "@id": "https://think-for-animals.vercel.app/#organization"
+          },
+          "inLanguage": ["zh-Hant", "en"]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Socket.IO for PandaPanda SSO & Cloud Responses -->
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+
+    <!-- Editorial Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg-primary: #000000;
+            --bg-elevated: #0a0a0a;
+            --bg-card: #0f0f0f;
+            --bg-hover: #171717;
+            --text-primary: #ffffff;
+            --text-secondary: #b3b3b3;
+            --text-muted: #737373;
+            --border-subtle: rgba(255, 255, 255, 0.14);
+            --border-strong: rgba(255, 255, 255, 0.42);
+            --font-sans: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Playfair Display', 'Noto Serif TC', Georgia, serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+            --max-width: 1240px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-sans);
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Institutional Top Announcement Strip */
+        .top-strip {
+            border-bottom: 1px solid var(--border-subtle);
+            background: #050505;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.08em;
+            color: var(--text-muted);
+            padding: 8px 0;
+        }
+        .top-strip-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .status-dot {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: #ffffff;
+            border-radius: 50%;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+
+        /* Sticky Header */
+        header.site-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 74px;
+            padding: 8px 0;
+            gap: 12px;
+            min-width: 0;
+        }
+
+        .brand-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 1;
+            min-width: 0;
+        }
+
+        .brand-logo {
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            display: block;
+            transition: border-color 0.2s ease, transform 0.2s ease;
+        }
+        .brand-link:hover .brand-logo {
+            border-color: var(--text-primary);
+            transform: scale(1.03);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+        .brand-zh {
+            font-family: var(--font-serif);
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: var(--text-primary);
+        }
+        .brand-en {
+            font-family: var(--font-mono);
+            font-size: 9.5px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-top: 3px;
+        }
+
+        nav.main-nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 16px;
+            min-width: 0;
+        }
+        nav.main-nav a {
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            color: var(--text-secondary);
+            transition: color 0.2s ease;
+            white-space: nowrap;
+        }
+        nav.main-nav a:hover {
+            color: var(--text-primary);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+        .header-actions .btn-primary,
+        .header-actions .btn-lang,
+        .header-actions .sso-login-btn {
+            white-space: nowrap;
+        }
+
+        .btn-lang {
+            background: transparent;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 7px 11px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.06em;
+            transition: all 0.2s ease;
+        }
+        .btn-lang:hover {
+            color: var(--text-primary);
+            border-color: var(--text-primary);
+        }
+
+        .btn-primary {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            border: 1px solid var(--text-primary);
+            padding: 9px 16px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s ease;
+        }
+        .btn-primary:hover {
+            background: transparent;
+            color: var(--text-primary);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+            padding: 12px 24px;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.2s ease;
+        }
+        .btn-outline:hover {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            border-color: var(--text-primary);
+        }
+
+        /* Auth Container (Monochrome Institutional Style) */
+        #auth-container {
+            position: relative;
+            z-index: 2003;
+            display: flex;
+            align-items: center;
+        }
+
+        .sso-login-btn {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border-strong);
+            padding: 7px 13px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            transition: all 0.2s ease;
+        }
+        .sso-login-btn:hover {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: transparent;
+            border: 1px solid var(--border-subtle);
+            color: var(--text-primary);
+            padding: 8px 10px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .mobile-drawer {
+            display: none;
+            border-top: 1px solid var(--border-subtle);
+            background: #050505;
+            padding: 16px 24px 24px;
+        }
+        .mobile-drawer.open {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .mobile-drawer a {
+            font-size: 15px;
+            color: var(--text-secondary);
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: 96px 0 84px;
+            border-bottom: 1px solid var(--border-subtle);
+            background:
+                radial-gradient(circle at 82% 20%, rgba(255, 255, 255, 0.06) 0%, rgba(0, 0, 0, 0) 48%),
+                linear-gradient(to bottom, #000000 0%, #050505 100%);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+            gap: 56px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 6px 14px;
+            margin-bottom: 28px;
+        }
+
+        .hero-title-zh {
+            font-family: var(--font-serif);
+            font-size: clamp(44px, 6.2vw, 76px);
+            font-weight: 900;
+            line-height: 1.08;
+            letter-spacing: 0.04em;
+            margin: 0 0 12px 0;
+        }
+
+        .hero-title-en {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: clamp(22px, 2.8vw, 34px);
+            font-weight: 500;
+            line-height: 1.25;
+            color: var(--text-secondary);
+            margin: 0 0 28px 0;
+        }
+
+        .hero-lead {
+            font-size: 17px;
+            line-height: 1.85;
+            color: var(--text-secondary);
+            max-width: 660px;
+            margin: 0 0 36px 0;
+        }
+
+        .hero-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 42px;
+        }
+
+        .hero-cta-row .btn-primary {
+            padding: 13px 26px;
+            font-size: 14px;
+        }
+
+        .hero-meta-bar {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 24px;
+            gap: 20px;
+        }
+        .meta-label {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+        .meta-value {
+            font-family: var(--font-mono);
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        /* Hero Emblem Card */
+        .hero-emblem-card {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            padding: 36px 28px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+        .hero-emblem-card::before,
+        .hero-emblem-card::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-color: var(--text-primary);
+            border-style: solid;
+        }
+        .hero-emblem-card::before {
+            top: -1px;
+            left: -1px;
+            border-width: 2px 0 0 2px;
+        }
+        .hero-emblem-card::after {
+            bottom: -1px;
+            right: -1px;
+            border-width: 0 2px 2px 0;
+        }
+
+        .hero-emblem-svg {
+            width: 164px;
+            height: 164px;
+            margin-bottom: 24px;
+        }
+
+        .emblem-caption-code {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+        .emblem-caption-text {
+            font-size: 13px;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Section Common */
+        section.section {
+            padding: 88px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            gap: 24px;
+            margin-bottom: 48px;
+            flex-wrap: wrap;
+        }
+
+        .section-index {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: clamp(28px, 3.6vw, 42px);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 0;
+            letter-spacing: 0.02em;
+        }
+
+        .section-subtitle {
+            max-width: 460px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        /* Manifesto Articles */
+        .manifesto-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            border-top: 1px solid var(--border-subtle);
+            border-left: 1px solid var(--border-subtle);
+        }
+
+        .manifesto-item {
+            padding: 36px 28px;
+            border-right: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+            background: var(--bg-primary);
+            transition: background 0.25s ease;
+        }
+        .manifesto-item:hover {
+            background: var(--bg-elevated);
+        }
+
+        .article-num {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .manifesto-item h3 {
+            font-family: var(--font-serif);
+            font-size: 21px;
+            font-weight: 700;
+            margin: 0 0 14px 0;
+            line-height: 1.35;
+        }
+
+        .manifesto-item p {
+            font-size: 14.5px;
+            color: var(--text-secondary);
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        /* Perspective Simulator */
+        .perspective-box {
+            margin-top: 56px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+        }
+
+        .perspective-head {
+            padding: 24px 28px;
+            border-bottom: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .perspective-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .ptab {
+            background: transparent;
+            color: var(--text-secondary);
+            border: 1px solid var(--border-subtle);
+            padding: 8px 14px;
+            font-size: 12.5px;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+        .ptab:hover {
+            border-color: var(--text-primary);
+            color: var(--text-primary);
+        }
+        .ptab.active {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            border-color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .perspective-compare {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .compare-col {
+            padding: 36px 32px;
+        }
+        .compare-col:first-child {
+            border-right: 1px solid var(--border-subtle);
+            background: #050505;
+        }
+        .compare-col:last-child {
+            background: #0d0d0d;
+        }
+
+        .lens-badge {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            display: inline-block;
+            padding: 4px 10px;
+            border: 1px solid var(--border-subtle);
+            margin-bottom: 18px;
+        }
+        .lens-badge.animal {
+            background: var(--text-primary);
+            color: var(--bg-primary);
+            border-color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .compare-col h4 {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            margin: 0 0 12px 0;
+        }
+        .compare-col p {
+            font-size: 14.5px;
+            color: var(--text-secondary);
+            margin: 0 0 16px 0;
+            line-height: 1.8;
+        }
+        .compare-question {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-primary);
+            border-left: 2px solid var(--text-primary);
+            padding-left: 12px;
+            margin-top: 16px;
+        }
+
+        /* Pillars Grid */
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .pillar-card {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            padding: 34px 30px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+        .pillar-card:hover {
+            border-color: var(--border-strong);
+            transform: translateY(-2px);
+        }
+
+        .pillar-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .pillar-code {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            color: var(--text-muted);
+        }
+        .pillar-card h3 {
+            font-family: var(--font-serif);
+            font-size: 22px;
+            margin: 0 0 12px 0;
+        }
+        .pillar-card p {
+            font-size: 14.5px;
+            color: var(--text-secondary);
+            margin: 0 0 20px 0;
+        }
+        .pillar-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .pillar-list li {
+            font-size: 13px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .pillar-list li::before {
+            content: '—';
+            color: var(--text-muted);
+            flex-shrink: 0;
+        }
+
+        /* Context & Data Grid */
+        .data-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            border-top: 1px solid var(--border-subtle);
+            border-left: 1px solid var(--border-subtle);
+        }
+        .data-cell {
+            padding: 32px 24px;
+            border-right: 1px solid var(--border-subtle);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .data-figure {
+            font-family: var(--font-mono);
+            font-size: clamp(28px, 3vw, 38px);
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 10px;
+        }
+        .data-label {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .data-note {
+            font-size: 12.5px;
+            color: var(--text-muted);
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        /* Initiatives */
+        .initiatives-list {
+            display: flex;
+            flex-direction: column;
+            border-top: 1px solid var(--border-subtle);
+        }
+        .initiative-row {
+            display: grid;
+            grid-template-columns: 160px 1fr 220px;
+            gap: 24px;
+            align-items: center;
+            padding: 28px 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .initiative-tag {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            padding: 5px 10px;
+            border: 1px solid var(--border-strong);
+            display: inline-block;
+            width: fit-content;
+        }
+        .initiative-row h3 {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            margin: 0 0 6px 0;
+        }
+        .initiative-row p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+        .initiative-meta {
+            text-align: right;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        /* Governance & Brand Kit */
+        .governance-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 36px;
+            align-items: stretch;
+        }
+        .gov-card {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            padding: 36px 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .brand-preview-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin: 24px 0;
+        }
+        .preview-tile {
+            border: 1px solid var(--border-subtle);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .preview-tile.dark {
+            background: #000000;
+            color: #ffffff;
+        }
+        .preview-tile.light {
+            background: #ffffff;
+            color: #000000;
+        }
+        .preview-tile span {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Pledge & Feedback Section */
+        .pledge-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+        .pledge-form {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            padding: 36px 32px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+        }
+        .form-control {
+            width: 100%;
+            background: #000000;
+            border: 1px solid var(--border-subtle);
+            color: #ffffff;
+            padding: 12px 14px;
+            font-family: var(--font-sans);
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+        .form-control:focus {
+            border-color: #ffffff;
+        }
+        textarea.form-control {
+            min-height: 92px;
+            resize: vertical;
+        }
+
+        .certificate-box {
+            margin-top: 24px;
+            border: 1px solid #ffffff;
+            background: #050505;
+            padding: 24px;
+            display: none;
+        }
+        .certificate-box.visible {
+            display: block;
+        }
+        .cert-id {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            margin: 8px 0;
+        }
+
+        /* Admin Responses Panel (Only shown to Admins) */
+        #adminResponsesSection {
+            display: none;
+            background: #050505;
+        }
+        .admin-toolbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+            padding: 18px 20px;
+            border: 1px solid var(--border-strong);
+            background: var(--bg-elevated);
+        }
+        .admin-responses-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .response-card {
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-elevated);
+            padding: 22px 24px;
+        }
+        .response-card-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+        .response-meta {
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            color: var(--text-muted);
+        }
+        .response-body {
+            font-size: 14.5px;
+            color: var(--text-primary);
+            margin: 8px 0 0 0;
+            white-space: pre-wrap;
+        }
+
+        /* FAQ Accordion */
+        .faq-list {
+            border-top: 1px solid var(--border-subtle);
+        }
+        .faq-item {
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .faq-q {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: var(--text-primary);
+            text-align: left;
+            padding: 22px 0;
+            font-size: 16px;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+        .faq-a {
+            display: none;
+            padding: 0 0 22px 0;
+            font-size: 14.5px;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        .faq-item.open .faq-a {
+            display: block;
+        }
+        .faq-icon {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        footer.site-footer {
+            padding: 64px 0 40px;
+            background: #000000;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 48px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+        .footer-col h4 {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin: 0 0 16px 0;
+        }
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .footer-col a {
+            font-size: 13.5px;
+            color: var(--text-secondary);
+            transition: color 0.2s ease;
+        }
+        .footer-col a:hover {
+            color: var(--text-primary);
+        }
+        .footer-bottom {
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* Responsive */
+        @media (max-width: 1080px) {
+            .hero-emblem-card { order: 2; max-width: 420px; margin: 0 auto; width: 100%; }
+            .hero-emblem-svg { width: 120px; height: 120px; }
+            .hero-grid,
+            .governance-grid,
+            .pledge-grid {
+                grid-template-columns: 1fr;
+            }
+            .manifesto-grid {
+                grid-template-columns: 1fr;
+            }
+            .data-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .initiative-row {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+            .initiative-meta {
+                text-align: left;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 1140px) {
+            nav.main-nav {
+                display: none;
+            }
+            .mobile-menu-btn {
+                display: inline-flex;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .pillars-grid,
+            .perspective-compare {
+                grid-template-columns: 1fr;
+            }
+            .compare-col:first-child {
+                border-right: none;
+                border-bottom: 1px solid var(--border-subtle);
+            }
+            .hero-meta-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 540px) {
+            .data-grid,
+            .footer-grid,
+            .brand-preview-row {
+                grid-template-columns: 1fr;
+            }
+            .header-actions .btn-primary {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Institutional Status Strip -->
+    <div class="top-strip">
+        <div class="container top-strip-inner">
+            <div>
+                <span class="status-dot"></span>
+                <span data-i18n="topStripLeft">ANIMAL RIGHTS ADVOCACY ORGANIZATION · CHARTER REF: TFAV-2026</span>
+            </div>
+            <div data-i18n="topStripRight">ANIMAL RIGHTS · NON-OWNERSHIP · AUTONOMY</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand-link" aria-label="為牠們想 Think from an animal's point of view Home">
+                <img src="./logo.svg" alt="為牠們想 Logo" class="brand-logo" width="40" height="40">
+                <div class="brand-text">
+                    <span class="brand-zh">為牠們想</span>
+                    <span class="brand-en">Think from an animal's point of view</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#manifesto" data-i18n="navManifesto">權利宣言</a>
+                <a href="#pillars" data-i18n="navPillars">四大主張</a>
+                <a href="#context" data-i18n="navContext">現實脈絡</a>
+                <a href="#initiatives" data-i18n="navInitiatives">組織行動</a>
+                <a href="#governance" data-i18n="navGovernance">識別規範</a>
+                <a href="#faq" data-i18n="navFaq">常見問答</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" id="langToggleBtn" class="btn-lang" onclick="toggleLanguage()">EN / 繁中</button>
+                <div id="auth-container">
+                    <button type="button" class="sso-login-btn" onclick="redirectToSSOLogin()">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                            <polyline points="10 17 15 12 10 7"></polyline>
+                            <line x1="15" y1="12" x2="3" y2="12"></line>
+                        </svg>
+                        <span data-i18n="btnLogin">登入帳號</span>
+                    </button>
+                </div>
+                <a href="#pledge" class="btn-primary" data-i18n="navJoin">連署與迴響</a>
+                <button type="button" class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileDrawer" class="mobile-drawer">
+            <a href="#manifesto" onclick="closeMobileMenu()" data-i18n="navManifesto">權利宣言</a>
+            <a href="#pillars" onclick="closeMobileMenu()" data-i18n="navPillars">四大主張</a>
+            <a href="#context" onclick="closeMobileMenu()" data-i18n="navContext">現實脈絡</a>
+            <a href="#initiatives" onclick="closeMobileMenu()" data-i18n="navInitiatives">組織行動</a>
+            <a href="#governance" onclick="closeMobileMenu()" data-i18n="navGovernance">識別規範</a>
+            <a href="#faq" onclick="closeMobileMenu()" data-i18n="navFaq">常見問答</a>
+            <a href="#pledge" onclick="closeMobileMenu()" data-i18n="navJoin">連署與迴響</a>
+        </div>
+    </header>
+
+    <main id="top">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="eyebrow">
+                        <span data-i18n="heroEyebrow">動物權利運動 · 非動物福利</span>
+                    </div>
+                    <h1 class="hero-title-zh" data-i18n="heroTitle">為牠們想。</h1>
+                    <p class="hero-title-en">Think from an animal's point of view.</p>
+                    <p class="hero-lead" data-i18n="heroLead">
+                        我們拒絕以「優化籠子」取代「拆毀籠子」。「為牠們想」立足於哲學上的動物權利（Animal Rights）而非妥協性的動物福利（Animal Welfare）——承襲彼得・辛格（Peter Singer）反對物種歧視與湯姆・雷根（Tom Regan）生命主體權利的思考，反對人類對非人類動物的飼養、傷害、暴力與所有權。
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="#pledge" class="btn-primary">
+                            <span data-i18n="heroCtaPrimary">提交連署與迴響</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#manifesto" class="btn-outline" data-i18n="heroCtaSecondary">閱讀動物權利憲章與對照</a>
+                    </div>
+
+                    <div class="hero-meta-bar">
+                        <div>
+                            <div class="meta-label" data-i18n="metaLabel1">連署與迴響數量</div>
+                            <div class="meta-value" id="pledgeCountDisplay">1,284</div>
+                        </div>
+                        <div>
+                            <div class="meta-label" data-i18n="metaLabel2">核心主張支柱</div>
+                            <div class="meta-value">04</div>
+                        </div>
+                        <div>
+                            <div class="meta-label" data-i18n="metaLabel3">哲學立場</div>
+                            <div class="meta-value" data-i18n="metaVal3">廢除論動物權 · 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-emblem-card" aria-label="Official Organization Emblem">
+                    <img src="./logo.svg" alt="為牠們想 Think from an animal's point of view 官方標誌" class="hero-emblem-svg">
+                    <div class="emblem-caption-code" data-i18n="emblemCode">組織徽章 · 視角翻轉之眼</div>
+                    <p class="emblem-caption-text" data-i18n="emblemCaption">
+                        雙弧眼眶象徵視角的徹底翻轉，瞳孔內的足印代表非人類動物作為獨立權利主體，而非人類財產或福利管理的客體。
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 00 / Animal Perspective Monologue -->
+        <section id="monologue" class="section" style="background:#050505;">
+            <div class="container">
+                <div class="section-header" style="margin-bottom:28px;">
+                    <div>
+                        <span class="section-index" data-i18n="sec00Index">00 / 動物視角獨白</span>
+                        <h2 class="section-title" data-i18n="sec00Title">牠們眼中的世界</h2>
+                    </div>
+                </div>
+                <div style="max-width:780px; border-left:2px solid rgba(255,255,255,0.28); padding:10px 0 10px 28px; display:flex; flex-direction:column; gap:14px; font-size:16.5px; line-height:1.9; color:#e5e5e5; letter-spacing:0.02em;">
+                    <p data-i18n="mono1" style="margin:0; font-weight:700; color:#ffffff; font-size:18px;">那是一個愚笨卻強大的物種</p>
+                    <p data-i18n="mono2" style="margin:0;">牠們明明這麼瘦弱 卻可以把我們打得千瘡百孔</p>
+                    <p data-i18n="mono3" style="margin:0;">牠們聽不懂我們說的話 牠們甚至還摸我們的頭 以為我們聽從牠們的命令</p>
+                    <p data-i18n="mono4" style="margin:0;">牠們明明細心照顧我們 但最後牠們總會把我們送去結束生命</p>
+                    <p data-i18n="mono5" style="margin:0;">牠們天天做一些愚蠢的事 例如讓我們無法離開這個地方 或者是在一旁跳來跳去 甚至還用鏈條拉著我們 逼迫我們做一些牠們喜歡的、愚蠢的事情</p>
+                    <p data-i18n="mono6" style="margin:0;">我們這麼自由 但最後還是會被牠們所禁錮</p>
+                    <p data-i18n="mono7" style="margin:0;">牠們把我們殺掉</p>
+                    <p data-i18n="mono8" style="margin:0;">做一些讓我們失去尊嚴的事 把我們開膛剖肚</p>
+                    <p data-i18n="mono9" style="margin:0;">牠們違反牠們的規則 把我們帶離家園 最後又把我們殺掉</p>
+                    <p data-i18n="mono10" style="margin:8px 0 0 0; font-weight:700; color:#ffffff; font-size:19px; letter-spacing:0.06em;">那是怎樣的物種呢</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 01 / Manifesto & Perspective Shift -->
+        <section id="manifesto" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec01Index">01 / 動物權利哲學宣言</span>
+                        <h2 class="section-title" data-i18n="manifestoTitle">動物權利憲章：權利而非福利</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="manifestoSub">
+                        動物福利只問「如何讓囚禁更舒適」；動物權利主張「不應存在囚禁、飼養與所有權本身」。
+                    </p>
+                </div>
+
+                <div class="manifesto-grid">
+                    <article class="manifesto-item">
+                        <span class="article-num" data-i18n="art01Num">條文 01 · 反對福利妥協</span>
+                        <h3 data-i18n="art1Title">權利論而非福利改良</h3>
+                        <p data-i18n="art1Desc">
+                            傳統「動物福利」承認人類擁有、飼養與利用動物的正當性，僅在過程中追求「人道優化」而不停止剝削。本運動採取哲學上的動物權利立場：動物具備固有價值，不得被降格為任何目的下的工具、商品或所有物。
+                        </p>
+                    </article>
+
+                    <article class="manifesto-item">
+                        <span class="article-num" data-i18n="art02Num">條文 02 · 自由權與生育權</span>
+                        <h3 data-i18n="art2Title">拒絕飼養、捍衛自由與生育權</h3>
+                        <p data-i18n="art2Desc">
+                            拒絕將野生或馴化動物納為私人財產或商業飼養對象。我們反對因人類方便、審美或管理需求而剝奪動物的自由權與身體自主權，反對強制繁殖、商業育種與任意剝奪動物的生育權。
+                        </p>
+                    </article>
+
+                    <article class="manifesto-item">
+                        <span class="article-num" data-i18n="art03Num">條文 03 · 反對非捕食獵殺</span>
+                        <h3 data-i18n="art3Title">反對非捕食用途的獵殺</h3>
+                        <p data-i18n="art3Desc">
+                            自然界中的捕食關係屬於生態演化的一部分；然而人類出於娛樂戰利品、皮草裝飾、族群清除、商業利益或制度性屠宰等「非自然捕食用途」所進行的獵殺，本質上是對生命權與存在權的系統性侵犯。
+                        </p>
+                    </article>
+                </div>
+
+                <!-- Interactive Perspective Simulator -->
+                <div class="perspective-box">
+                    <div class="perspective-head">
+                        <div>
+                            <span class="section-index" style="margin-bottom:4px;" data-i18n="lensSubtitle">哲學視角 · 權利與福利的本質對照</span>
+                            <strong style="font-size:16px;" data-i18n="simTitle">從「福利優化」轉向「動物權利」的視角</strong>
+                        </div>
+                        <div class="perspective-tabs" role="tablist">
+                            <button type="button" class="ptab active" onclick="switchPerspective('captivity', this)" data-i18n="tabCompanion">拒絕飼養與所有權</button>
+                            <button type="button" class="ptab" onclick="switchPerspective('reproduction', this)" data-i18n="tabCaptive">自由權與生育權</button>
+                            <button type="button" class="ptab" onclick="switchPerspective('hunting', this)" data-i18n="tabFarming">反對非捕食獵殺</button>
+                            <button type="button" class="ptab" onclick="switchPerspective('abolition', this)" data-i18n="tabWildlife">廢除而非「人道利用」</button>
+                        </div>
+                    </div>
+
+                    <div class="perspective-compare">
+                        <div class="compare-col">
+                            <span class="lens-badge" data-i18n="humanLensLabel">WELFARE / HUMAN LENS · 動物福利與人類中心視角</span>
+                            <h4 id="simHumanTitle">「只要給予足夠大的空間與飼料，飼養寵物與展示動物就是善待。」</h4>
+                            <p id="simHumanDesc">
+                                動物福利派主張在「保留人類所有權」的前提下改善環境，甚至以「保護」之名將動物圈養於家庭、動物園或繁殖場，視生命為可被管領、挑選與買賣的依附客體。
+                            </p>
+                        </div>
+                        <div class="compare-col">
+                            <span class="lens-badge animal" data-i18n="animalLensLabel">ANIMAL RIGHTS LENS · 為牠們想的權利視角</span>
+                            <h4 id="simAnimalTitle">「善待的終點不是更精緻的牢籠，而是承認我不屬於任何人。」</h4>
+                            <p id="simAnimalDesc">
+                                從動物的角度出發，再昂貴的項圈與圍欄依然是自由的剝奪。真正的尊重是停止將生命商品化與私產化，終止商業繁殖與新增飼養，讓生命保有其獨立主體與尊嚴。
+                            </p>
+                            <div class="compare-question" id="simQuestion">
+                                哲學命題：我們是在思考「如何更好地管理牠」，還是在承認「我本來就沒有權力擁有牠」？
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 / Four Pillars -->
+        <section id="pillars" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec02Index">02 / 權利核心支柱</span>
+                        <h2 class="section-title" data-i18n="pillarsTitle">動物權利四大核心主張</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="pillarsSub">
+                        以廢除論動物權利為準則，不以改良現狀作為終點，明確劃定人類干預的倫理邊界。
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-top">
+                            <span class="pillar-code">PILLAR 01 · ANTI-OWNERSHIP</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <path d="M12 3v18M5 8h14M7 8l-3 7h6l-3-7zM17 8l-3 7h6l-3-7z"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="p1Title">拒絕飼養與財產化（反對所有權）</h3>
+                        <p data-i18n="p1Desc">反對將動物視為可買賣、贈與、展示或任意處置的私有財產，主張逐步終止商業育種與所有權式飼養制度。</p>
+                        <ul class="pillar-list">
+                            <li data-i18n="p1L1">反對任何形式的活體買賣、商業繁殖與品種選育</li>
+                            <li data-i18n="p1L2">反對動物園、水族館及馬戲團等圈養展示體系</li>
+                            <li data-i18n="p1L3">在過渡期僅以庇護與復歸自然為目標，不新增飼養循環</li>
+                        </ul>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-top">
+                            <span class="pillar-code">PILLAR 02 · LIBERTY &amp; REPRODUCTIVE RIGHTS</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <circle cx="12" cy="12" r="9"/>
+                                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="p2Title">捍衛自由權與生育權（反對身體控制）</h3>
+                        <p data-i18n="p2Desc">動物擁有與生俱來的行動自由與身體完整權，反對人類出於管理便利或市場需求而剥奪其生育權與自然社群。</p>
+                        <ul class="pillar-list">
+                            <li data-i18n="p2L1">尊重動物的生育自主與親子連結，反對強迫配種與骨肉分離</li>
+                            <li data-i18n="p2L2">反對為人類審美或方便而施行的去爪、剪耳、斷尾與強制控制</li>
+                            <li data-i18n="p2L3">保障野生動物自由遷徙、覓食與棲地主權不被割裂</li>
+                        </ul>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-top">
+                            <span class="pillar-code">PILLAR 03 · ANTI-NON-PREDATION KILLING</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                                <line x1="7" y1="9" x2="17" y2="9"/>
+                                <line x1="7" y1="13" x2="17" y2="13"/>
+                                <line x1="7" y1="17" x2="13" y2="17"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="p3Title">反對一切非捕食用途的獵殺</h3>
+                        <p data-i18n="p3Desc">嚴格區分自然生態鏈中的生存捕食與人類社會的非捕食獵殺，全面反對戰利品狩獵、撲殺、皮草取皮與實驗消耗。</p>
+                        <ul class="pillar-list">
+                            <li data-i18n="p3L1">反對娛樂狩獵、戰利品獵殺與以「生態調節」為名之撲殺</li>
+                            <li data-i18n="p3L2">反對皮草、羽毛、象牙及非生存必需之動物身體製品</li>
+                            <li data-i18n="p3L3">推動全面替代方案，終結對生命權的制度化剝奪</li>
+                        </ul>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-top">
+                            <span class="pillar-code">PILLAR 04 · ABOLITIONIST EDUCATION</span>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <path d="M2 6s4-2 10-2 10 2 10 2v13s-4-2-10-2-10 2-10 2V6z"/>
+                                <line x1="12" y1="4" x2="12" y2="17"/>
+                            </svg>
+                        </div>
+                        <h3 data-i18n="p4Title">動物權利哲學教育與視角轉譯</h3>
+                        <p data-i18n="p4Desc">釐清「動物福利」與「動物權利」的哲學差異，透過開源論述與公共對話，破除物種歧視（Speciesism）。</p>
+                        <ul class="pillar-list">
+                            <li data-i18n="p4L1">建置開源動物權利倫理教材與批判性思辨教案</li>
+                            <li data-i18n="p4L2">檢視法律與媒體語言中將動物物化、財產化的隱性偏見</li>
+                            <li data-i18n="p4L3">串聯跨領域學者與公民，建立以權利為核心的公共論述</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 / Global Context & Data -->
+        <section id="context" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec03Index">03 / 結構現實與困境</span>
+                        <h2 class="section-title" data-i18n="contextTitle">福利改良無法終結的結構現實</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="contextSub">
+                        當剝削被合法化為「產業」與「所有權」，單純改善待遇永遠追不上每年數以百億計的生命消耗。
+                    </p>
+                </div>
+
+                <div class="data-grid">
+                    <div class="data-cell">
+                        <div class="data-figure">80B+</div>
+                        <div class="data-label" data-i18n="d1Label">每年遭系統性繁殖與宰殺之陸生動物</div>
+                        <p class="data-note" data-i18n="d1Note">聯合國糧農組織（FAO）數據顯示，每年逾八百億隻陸生動物在人為控制生殖與行動的工業體系中誕生並被終結生命。</p>
+                    </div>
+
+                    <div class="data-cell">
+                        <div class="data-figure">200M+</div>
+                        <div class="data-label" data-i18n="d2Label">因所有權與繁殖體系衍生的流浪個體</div>
+                        <p class="data-note" data-i18n="d2Note">全球數億隻流浪犬貓的根源，正是人類將動物納入私有財產、商業育種與任意遺棄的結構後果。</p>
+                    </div>
+
+                    <div class="data-cell">
+                        <div class="data-figure">1M+</div>
+                        <div class="data-label" data-i18n="d3Label">棲地與自由權遭人類侵占而瀕危的物種</div>
+                        <p class="data-note" data-i18n="d3Note">IPBES 報告指出約一百萬種物種因棲地割裂、非捕食獵殺與生態侵占正面臨滅絕危機。</p>
+                    </div>
+
+                    <div class="data-cell">
+                        <div class="data-figure">01</div>
+                        <div class="data-label" data-i18n="d4Label">根本的倫理轉向：廢除所有權</div>
+                        <p class="data-note" data-i18n="d4Note">唯有人類承認動物不屬於我們，停止飼養、圈養與非捕食獵殺，權利才不再只是附屬在利用之上的恩賜。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 / Active Initiatives -->
+        <section id="initiatives" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec04Index">04 / 進行中的倡議行動</span>
+                        <h2 class="section-title" data-i18n="initTitle">進行中的權利倡議行動</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="initSub">
+                        從哲學論述、法制倡議到空間設計，持續推動不以「利用動物」為前提的社會轉型。
+                    </p>
+                </div>
+
+                <div class="initiatives-list">
+                    <div class="initiative-row">
+                        <span class="initiative-tag">[RIGHTS · 01]</span>
+                        <div>
+                            <h3 data-i18n="i1Title">「非財產地位」法制研究與反商業育種倡議</h3>
+                            <p data-i18n="i1Desc">推動從根本上取消動物的「動產」法律定位，主張全面禁止商業活體買賣、展示性圈養與強制配種產業。</p>
+                        </div>
+                        <div class="initiative-meta">CHARTER · 2026</div>
+                    </div>
+
+                    <div class="initiative-row">
+                        <span class="initiative-tag">[SOVEREIGNTY · 02]</span>
+                        <div>
+                            <h3 data-i18n="i2Title">「停止非捕食獵殺」野生動物棲地主權計畫</h3>
+                            <p data-i18n="i2Desc">反對任何以娛樂、戰利品或都市開發便利為由的獵殺與撲殺，倡議人類城市退讓與生態廊道復歸。</p>
+                        </div>
+                        <div class="initiative-meta">POLICY BRIEF</div>
+                    </div>
+
+                    <div class="initiative-row">
+                        <span class="initiative-tag">[PHILOSOPHY · 03]</span>
+                        <div>
+                            <h3 data-i18n="i3Title">「權利 vs 福利」開源動物倫理資料庫</h3>
+                            <p data-i18n="i3Desc">系統化整理 Tom Regan、Gary Francione 等動物權利哲學脈絡與中文思辨教材，破除「人道剝削」的認知迷思。</p>
+                        </div>
+                        <div class="initiative-meta">CC BY-SA 4.0</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 05 / Governance & Official Brand Identity -->
+        <section id="governance" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec05Index">05 / 組織治理與識別規範</span>
+                        <h2 class="section-title" data-i18n="govTitle">組織治理與官方識別規範</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="govSub">
+                        保持獨立、非營利、去商業化與零動物剝削立場。所有識別素材遵守純黑底白字規範。
+                    </p>
+                </div>
+
+                <div class="governance-grid">
+                    <div class="gov-card">
+                        <div>
+                            <span class="article-num" data-i18n="charterPrinciplesNum">憲章原則 · 組織立場原則</span>
+                            <h3 style="font-family: var(--font-serif); font-size: 24px; margin: 0 0 16px 0;" data-i18n="govCardTitle">
+                                廢除論動物權、獨立性與公開透明
+                            </h3>
+                            <p style="color: var(--text-secondary); font-size: 14.5px; margin-bottom: 18px;" data-i18n="govCardP1">
+                                「為牠們想 Think from an animal's point of view」拒絕與任何涉及動物飼養、買賣、展示或動物實驗的機構合作或接受資助。我們明確區分「動物權利」與「動物福利」，不替任何維持剝削結構的妥協方案背書。
+                            </p>
+                            <p style="color: var(--text-secondary); font-size: 14.5px; margin: 0;" data-i18n="govCardP2">
+                                本網站原始碼與倡議文件託管於獨立的 GitHub 公開儲存庫，確保所有運動文獻可被公眾查證與引用。
+                            </p>
+                        </div>
+                        <div style="margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="https://github.com/pandapanda6666/think-for-animals" target="_blank" rel="noopener" class="btn-outline" style="padding: 10px 18px; font-size: 13px;">
+                                <span data-i18n="govRepoBtn">檢視公開儲存庫 (GitHub)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="gov-card">
+                        <div>
+                            <span class="article-num" data-i18n="visualIdNum">官方視覺識別 · 官方標誌資產</span>
+                            <h3 style="font-family: var(--font-serif); font-size: 24px; margin: 0 0 10px 0;" data-i18n="brandTitle">
+                                「同理之眼」組織徽章
+                            </h3>
+                            <p style="color: var(--text-secondary); font-size: 13.5px; margin: 0;" data-i18n="brandDesc">
+                                外環四向刻度代表視角校準，眼廓與負空間足印象徵非人類動物作為不可讓渡的權利主體。
+                            </p>
+
+                            <div class="brand-preview-row">
+                                <div class="preview-tile dark">
+                                    <img src="./logo.svg" alt="Dark Background Logo" width="64" height="64">
+                                    <span>PRIMARY · BLACK</span>
+                                </div>
+                                <div class="preview-tile light">
+                                    <img src="./logo.svg" alt="Light Background Logo" width="64" height="64" style="border-radius: 10px;">
+                                    <span>CONTRAST · SEAL</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="./logo.svg" download="think-for-animals-logo.svg" class="btn-primary" style="font-size: 13px;">
+                                <span data-i18n="downloadSvg">下載官方向量 Logo (SVG)</span>
+                            </a>
+                            <a href="./logo-512.png" download="think-for-animals-logo-512.png" class="btn-outline" style="padding: 9px 16px; font-size: 13px;">
+                                <span data-i18n="downloadPng">下載高畫質 PNG</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 06 / Join, Pledge & Public Responses -->
+        <section id="pledge" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec06Index">06 / 連署與迴響</span>
+                        <h2 class="section-title" data-i18n="pledgeTitle">簽署動物權利宣言並留下迴響</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="pledgeSub">
+                        支持以「拒絕飼養、捍衛自由與生育權、反對非捕食獵殺」為核心的視角轉換。登入帳號提交的迴響將同步儲存至組織雲端。
+                    </p>
+                </div>
+
+                <div class="pledge-grid">
+                    <div>
+                        <h3 style="font-family: var(--font-serif); font-size: 24px; margin: 0 0 16px 0;" data-i18n="pledgeHeading">
+                            動物權利視角的五項核心承諾
+                        </h3>
+                        <ul class="pillar-list" style="border-top:none; padding-top:0; gap:14px;">
+                            <li data-i18n="c1"><strong>拒絕將動物視為財產</strong>：不支持寵物買賣、商業育種與新增飼養，終止所有權心態。</li>
+                            <li data-i18n="c2"><strong>尊重身體與生育自主權</strong>：反對強制配種、人工繁殖控制與為人類審美或便利所做的身體改造。</li>
+                            <li data-i18n="c3"><strong>捍衛自由權與拒絕圈養</strong>：不參與、不資助動物園、水族館、動物展演等剝奪自由的商業機構。</li>
+                            <li data-i18n="c4"><strong>反對非捕食用途的獵殺</strong>：拒絕皮草、戰利品狩獵、撲殺及非自然捕食關係的系統性宰殺。</li>
+                            <li data-i18n="c5"><strong>區辨權利與福利</strong>：在公共對話中堅守動物權利立場，不以「人道改良」合理化持續剝削。</li>
+                        </ul>
+                    </div>
+
+                    <div class="pledge-form">
+                        <form id="pledgeForm" onsubmit="submitPledge(event)">
+                            <div class="form-group">
+                                <label for="pledgeName" data-i18n="fName">署名名稱 / 暱稱 (NAME OR ALIAS)</label>
+                                <input type="text" id="pledgeName" class="form-control" required placeholder="請輸入您的名稱（登入帳號將自動帶入）" data-i18n-placeholder="phName">
+                            </div>
+                            <div class="form-group">
+                                <label for="pledgeRegion" data-i18n="fRegion">所在城市或地區 (CITY / REGION)</label>
+                                <input type="text" id="pledgeRegion" class="form-control" required placeholder="例如：臺北、東京、倫敦" data-i18n-placeholder="phRegion">
+                            </div>
+                            <div class="form-group">
+                                <label for="pledgeFocus" data-i18n="fFocus">最認同的權利主張 (FOCUS AREA)</label>
+                                <select id="pledgeFocus" class="form-control">
+                                    <option value="拒絕飼養與反對所有權" data-i18n="optFocus1">拒絕飼養與反對所有權</option>
+                                    <option value="捍衛自由權與生育自主權" data-i18n="optFocus2">捍衛自由權與生育自主權</option>
+                                    <option value="反對非捕食用途的獵殺" data-i18n="optFocus3">反對非捕食用途的獵殺</option>
+                                    <option value="動物權利哲學教育（非動物福利）" data-i18n="optFocus4">動物權利哲學教育（非動物福利）</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="pledgeMessage" data-i18n="fMessage">給本運動的迴響與觀點 (RESPONSE / STATEMENT)</label>
+                                <textarea id="pledgeMessage" class="form-control" placeholder="分享您對於動物權利、拒絕飼養或動物視角的想法與建議（管理員帳號可於後臺檢視所有迴響）" data-i18n-placeholder="phMessage"></textarea>
+                            </div>
+                            <button type="submit" id="pledgeSubmitBtn" class="btn-primary" style="width:100%; justify-content:center; padding: 13px;" data-i18n="fSubmit">
+                                提交連署與迴響
+                            </button>
+                        </form>
+
+                        <div id="certificateBox" class="certificate-box">
+                            <span class="article-num" style="margin-bottom:4px;" data-i18n="certVerifiedLabel">已驗證連署憑證 · 連署與迴響已記錄</span>
+                            <div class="cert-id" id="certIdText">TFAV-2026-001285</div>
+                            <p id="certSummaryText" style="font-size:13px; color:var(--text-secondary); margin: 0 0 12px 0;"></p>
+                            <button type="button" class="btn-outline" style="padding: 7px 14px; font-size: 12px;" onclick="copyCertificate()">
+                                <span id="copyCertBtnText" data-i18n="copyCert">複製宣言憑證文字</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admin Only: Cloud Responses Viewer -->
+        <section id="adminResponsesSection" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="adminSecTag">[管理員專用] · 雲端迴響檢視中心</span>
+                        <h2 class="section-title" data-i18n="adminSecTitle">管理員迴響檢視中心</h2>
+                    </div>
+                    <p class="section-subtitle" data-i18n="adminSecSub">
+                        已驗證管理員身分。此區塊僅對管理員帳號顯示，可即時檢視、篩選並匯出所有公眾連署與迴響紀錄。
+                    </p>
+                </div>
+
+                <div class="admin-toolbar">
+                    <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+                        <span class="lens-badge animal" style="margin:0;">ADMIN VERIFIED</span>
+                        <span style="font-family:var(--font-mono); font-size:13px;"><span data-i18n="adminTotalLabel">雲端迴響總數：</span><strong id="adminTotalCount">0</strong></span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                        <input type="text" id="adminSearchInput" class="form-control" style="width:220px; padding:8px 12px; font-size:12.5px;" placeholder="搜尋名稱、地區或迴響..." data-i18n-placeholder="phAdminSearch" oninput="renderAdminResponses()">
+                        <button type="button" class="btn-outline" style="padding:8px 14px; font-size:12px;" onclick="fetchCloudResponses()" data-i18n="adminRefreshBtn">重新整理</button>
+                        <button type="button" class="btn-primary" style="padding:8px 14px; font-size:12px;" onclick="exportResponsesJson()" data-i18n="adminExportBtn">匯出 JSON</button>
+                    </div>
+                </div>
+
+                <div id="adminResponsesList" class="admin-responses-list">
+                    <div style="padding:32px; border:1px solid var(--border-subtle); text-align:center; color:var(--text-muted); font-size:13.5px;">
+                        正在從雲端讀取迴響資料...
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 07 / FAQ -->
+        <section id="faq" class="section" style="border-bottom: none;">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-index" data-i18n="sec07Index">07 / 常見問題與哲學解答</span>
+                        <h2 class="section-title" data-i18n="faqTitle">常見問題與哲學立場說明</h2>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                            <span data-i18n="q1">為什麼本運動強調「動物權利」，而不是一般的「動物福利」？</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-a" data-i18n="a1">
+                            動物福利（Animal Welfare）在哲學上仍默許人類把動物當作財產與資源來利用，只是要求「把籠子做大一點、過程人道一點」，而不停止剝削本身。本運動主張動物權利（Animal Rights）：非人類動物本身就是目的，擁有不可侵犯的自由權、身體完整權與生命權，因此根本上反對飼養、圈養、剝奪生育權與非捕食用途的獵殺。
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                            <span data-i18n="q2">如何理解「反對非捕食用途的獵殺」？</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-a" data-i18n="a2">
+                            自然界中的野生捕食者是為了維繫生態與生存本能而捕食；但人類社會中的戰利品狩獵、皮草取皮、娛樂射擊、工程清除撲殺與工業化養殖宰殺，並非自然生態捕食，而是單方面對動物生命權的剝奪。我們反對所有非捕食用途的獵殺與死亡製造。
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-q" onclick="toggleFaq(this)">
+                            <span data-i18n="q3">為什麼官網提供帳號登入？管理員可以做什麼？</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-a" data-i18n="a3">
+                            本網站已整合 PandaPanda 統一登入系統（SSO）。一般成員登入後可以將連署與迴響關聯至個人帳號並同步雲端；管理員帳號登入驗證後，可直接在網站內解鎖「管理員迴響檢視中心」，查閱、搜尋與匯出所有公眾提交的迴響紀錄。
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#top" class="brand-link" style="margin-bottom: 16px;">
+                        <img src="./logo.svg" alt="為牠們想 Logo" class="brand-logo" width="40" height="40">
+                        <div class="brand-text">
+                            <span class="brand-zh">為牠們想</span>
+                            <span class="brand-en">Think from an animal's point of view</span>
+                        </div>
+                    </a>
+                    <p style="font-size: 13px; color: var(--text-muted); max-width: 340px; line-height: 1.75;" data-i18n="footerDesc">
+                        立足哲學上的動物權利，拒絕飼養與所有權、捍衛自由權與生育權、反對非捕食用途的獵殺。
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="fCol1">倡議架構</h4>
+                    <ul>
+                        <li><a href="#manifesto" data-i18n="navManifesto">權利宣言</a></li>
+                        <li><a href="#pillars" data-i18n="navPillars">四大主張</a></li>
+                        <li><a href="#context" data-i18n="navContext">現實脈絡</a></li>
+                        <li><a href="#initiatives" data-i18n="navInitiatives">組織行動</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="fCol2">組織資訊</h4>
+                    <ul>
+                        <li><a href="#governance" data-i18n="navGovernance">識別規範</a></li>
+                        <li><a href="#pledge" data-i18n="navJoin">連署與迴響</a></li>
+                        <li><a href="#faq" data-i18n="navFaq">常見問答</a></li>
+                        <li><a href="./logo.svg" download="think-for-animals-logo.svg" data-i18n="downloadSvg">下載官方 SVG 標誌</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 data-i18n="fCol3">關聯生態與友站</h4>
+                    <ul>
+                        <li><a href="https://world-with-love.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkWwl">世界有愛（人類輔導與動保資源）</a></li>
+                        <li><a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkPanda">PandaPanda 官方總站</a></li>
+                        <li><a href="https://github.com/pandapanda6666/think-for-animals" target="_blank" rel="noopener" data-i18n="fLinkGithub">GitHub 原始碼庫</a></li>
+                        <li><a href="./sitemap.xml" data-i18n="fLinkSitemap">網站地圖 XML</a></li>
+                        <li><a href="./robots.txt" data-i18n="fLinkRobots">搜尋引擎爬蟲規範</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div id="tfaVisitorStatsBar" style="margin-top:28px; padding:14px 18px; border:1px solid var(--border-subtle); background:#0a0a0a; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:10px 18px; font-family:var(--font-mono); font-size:12px; color:var(--text-secondary);">
+                <span>載入進入人數統計中...</span>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 為牠們想 Think from an animal's point of view. All Rights Reserved.</span>
+                <span>ANIMAL RIGHTS MOVEMENT · THINK-FOR-ANIMALS.VERCEL.APP</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const LOGIN_HUB_URL = 'https://pandapandaai.vercel.app/login-hub/';
+        const APP_ID = 'think-for-animals';
+        let currentLang = 'zh';
+        let socket = null;
+        let currentUser = null;
+        let isAdminUser = false;
+        let cloudResponses = [];
+
+        const i18nData = {
+            zh: {
+                topStripLeft: "動物權利倡議組織 · 憲章編號 TFAV-2026",
+                topStripRight: "動物權利 · 拒絕所有權 · 自主自由",
+                navManifesto: "權利宣言",
+                navPillars: "四大主張",
+                navContext: "現實脈絡",
+                navInitiatives: "組織行動",
+                navGovernance: "識別規範",
+                navFaq: "常見問答",
+                navJoin: "連署與迴響",
+                btnLogin: "登入帳號",
+                heroEyebrow: "動物權利運動 · 非動物福利",
+                heroTitle: "為牠們想。",
+                heroLead: "我們拒絕以「優化籠子」取代「拆毀籠子」。「為牠們想」立足於哲學上的動物權利（Animal Rights）而非妥協性的動物福利（Animal Welfare）——承襲彼得・辛格（Peter Singer）反對物種歧視與湯姆・雷根（Tom Regan）生命主體權利的思考，反對人類對非人類動物的飼養、傷害、暴力與所有權。",
+                heroCtaPrimary: "提交連署與迴響",
+                heroCtaSecondary: "閱讀動物權利憲章與對照",
+                metaLabel1: "連署與迴響數量",
+                metaLabel2: "核心主張支柱",
+                metaLabel3: "哲學立場",
+                metaVal3: "廢除論動物權 · 2026",
+                emblemCode: "組織徽章 · 視角翻轉之眼",
+                emblemCaption: "雙弧眼眶象徵視角的徹底翻轉，瞳孔內的足印代表非人類動物作為獨立權利主體，而非人類財產或福利管理的客體。",
+                sec00Index: "00 / 動物視角獨白",
+                sec00Title: "牠們眼中的世界",
+                sec01Index: "01 / 動物權利哲學宣言",
+                art01Num: "條文 01 · 反對福利妥協",
+                art02Num: "條文 02 · 自由權與生育權",
+                art03Num: "條文 03 · 反對非捕食獵殺",
+                lensSubtitle: "哲學視角 · 權利與福利的本質對照",
+                sec02Index: "02 / 權利核心支柱",
+                sec03Index: "03 / 結構現實與困境",
+                sec04Index: "04 / 進行中的倡議行動",
+                sec05Index: "05 / 組織治理與識別規範",
+                charterPrinciplesNum: "憲章原則 · 組織立場原則",
+                visualIdNum: "官方視覺識別 · 官方標誌資產",
+                sec06Index: "06 / 連署與迴響",
+                certVerifiedLabel: "已驗證連署憑證 · 連署與迴響已記錄",
+                sec07Index: "07 / 常見問題與哲學解答",
+                fCol1: "倡議架構",
+                fCol2: "組織資訊",
+                fCol3: "關聯生態與友站",
+                downloadSvg: "下載官方 SVG 標誌",
+                manifestoTitle: "動物權利憲章：權利而非福利",
+                manifestoSub: "動物福利只問「如何讓囚禁更舒適」；動物權利主張「不應存在囚禁、飼養與所有權本身」。",
+                art1Title: "權利論而非福利改良",
+                art1Desc: "傳統「動物福利」承認人類擁有、飼養與利用動物的正當性，僅在過程中追求「人道優化」而不停止剝削。本運動採取哲學上的動物權利立場：動物具備固有價值，不得被降格為任何目的下的工具、商品或所有物。",
+                art2Title: "拒絕飼養、捍衛自由與生育權",
+                art2Desc: "拒絕將野生或馴化動物納為私人財產或商業飼養對象。我們反對因人類方便、審美或管理需求而剝奪動物的自由權與身體自主權，反對強制繁殖、商業育種與任意剝奪動物的生育權。",
+                art3Title: "反對非捕食用途的獵殺",
+                art3Desc: "自然界中的捕食關係屬於生態演化的一部分；然而人類出於娛樂戰利品、皮草裝飾、族群清除、商業利益或制度性屠宰等「非自然捕食用途」所進行的獵殺，本質上是對生命權與存在權的系統性侵犯。",
+                simTitle: "從「福利優化」轉向「動物權利」的視角",
+                tabCompanion: "拒絕飼養與所有權",
+                tabCaptive: "自由權與生育權",
+                tabFarming: "反對非捕食獵殺",
+                tabWildlife: "廢除而非「人道利用」",
+                humanLensLabel: "動物福利與人類中心視角",
+                animalLensLabel: "為牠們想的動物權利視角",
+                pillarsTitle: "動物權利四大核心主張",
+                pillarsSub: "以廢除論動物權利為準則，不以改良現狀作為終點，明確劃定人類干預的倫理邊界。",
+                p1Title: "拒絕飼養與財產化（反對所有權）",
+                p1Desc: "反對將動物視為可買賣、贈與、展示或任意處置的私有財產，主張逐步終止商業育種與所有權式飼養制度。",
+                p1L1: "反對任何形式的活體買賣、商業繁殖與品種選育",
+                p1L2: "反對動物園、水族館及馬戲團等圈養展示體系",
+                p1L3: "在過渡期僅以庇護與復歸自然為目標，不新增飼養循環",
+                p2Title: "捍衛自由權與生育權（反對身體控制）",
+                p2Desc: "動物擁有與生俱來的行動自由與身體完整權，反對人類出於管理便利或市場需求而剥奪其生育權與自然社群。",
+                p2L1: "尊重動物的生育自主與親子連結，反對強迫配種與骨肉分離",
+                p2L2: "反對為人類審美或方便而施行的去爪、剪耳、斷尾與強制控制",
+                p2L3: "保障野生動物自由遷徙、覓食與棲地主權不被割裂",
+                p3Title: "反對一切非捕食用途的獵殺",
+                p3Desc: "嚴格區分自然生態鏈中的生存捕食與人類社會的非捕食獵殺，全面反對戰利品狩獵、撲殺、皮草取皮與實驗消耗。",
+                p3L1: "反對娛樂狩獵、戰利品獵殺與以「生態調節」為名之撲殺",
+                p3L2: "反對皮草、羽毛、象牙及非生存必需之動物身體製品",
+                p3L3: "推動全面替代方案，終結對生命權的制度化剝奪",
+                p4Title: "動物權利哲學教育與視角轉譯",
+                p4Desc: "釐清「動物福利」與「動物權利」的哲學差異，透過開源論述與公共對話，破除物種歧視（Speciesism）。",
+                p4L1: "建置開源動物權利倫理教材與批判性思辨教案",
+                p4L2: "檢視法律與媒體語言中將動物物化、財產化的隱性偏見",
+                p4L3: "串聯跨領域學者與公民，建立以權利為核心的公共論述",
+                contextTitle: "福利改良無法終結的結構現實",
+                contextSub: "當剝削被合法化為「產業」與「所有權」，單純改善待遇永遠追不上每年數以百億計的生命消耗。",
+                d1Label: "每年遭系統性繁殖與宰殺之陸生動物",
+                d1Note: "聯合國糧農組織（FAO）數據顯示，每年逾八百億隻陸生動物在人為控制生殖與行動的工業體系中誕生並被終結生命。",
+                d2Label: "因所有權與繁殖體系衍生的流浪個體",
+                d2Note: "全球數億隻流浪犬貓的根源，正是人類將動物納入私有財產、商業育種與任意遺棄的結構後果。",
+                d3Label: "棲地與自由權遭人類侵占而瀕危的物種",
+                d3Note: "IPBES 報告指出約一百萬種物種因棲地割裂、非捕食獵殺與生態侵占正面臨滅絕危機。",
+                d4Label: "根本的倫理轉向：廢除所有權",
+                d4Note: "唯有人類承認動物不屬於我們，停止飼養、圈養與非捕食獵殺，權利才不再只是附屬在利用之上的恩賜。",
+                initTitle: "進行中的權利倡議行動",
+                initSub: "從哲學論述、法制倡議到空間設計，持續推動不以「利用動物」為前提的社會轉型。",
+                i1Title: "「非財產地位」法制研究與反商業育種倡議",
+                i1Desc: "推動從根本上取消動物的「動產」法律定位，主張全面禁止商業活體買賣、展示性圈養與強制配種產業。",
+                i2Title: "「停止非捕食獵殺」野生動物棲地主權計畫",
+                i2Desc: "反對任何以娛樂、戰利品或都市開發便利為由的獵殺與撲殺，倡議人類城市退讓與生態廊道復歸。",
+                i3Title: "「權利 vs 福利」開源動物倫理資料庫",
+                i3Desc: "系統化整理 Tom Regan、Gary Francione 等動物權利哲學脈絡與中文思辨教案，破除「人道剝削」的認知迷思。",
+                govTitle: "組織治理與官方識別規範",
+                govSub: "保持獨立、非營利、去商業化與零動物剝削立場。所有識別素材遵守純黑底白字規範。",
+                govCardTitle: "廢除論動物權、獨立性與公開透明",
+                govCardP1: "「為牠們想 Think from an animal's point of view」拒絕與任何涉及動物飼養、買賣、展示或動物實驗的機構合作或接受資助。我們明確區分「動物權利」與「動物福利」，不替任何維持剝削結構的妥協方案背書。",
+                govCardP2: "本網站原始碼與倡議文件託管於獨立的 GitHub 公開儲存庫，確保所有運動文獻可被公眾查證與引用。",
+                govRepoBtn: "檢視公開儲存庫 (GitHub)",
+                brandTitle: "「同理之眼」組織徽章",
+                brandDesc: "外環四向刻度代表視角校準，眼廓與負空間足印象徵非人類動物作為不可讓渡的權利主體。",
+                downloadSvg: "下載官方向量 Logo (SVG)",
+                downloadPng: "下載高畫質 PNG",
+                pledgeTitle: "簽署動物權利宣言並留下迴響",
+                pledgeSub: "支持以「拒絕飼養、捍衛自由與生育權、反對非捕食獵殺」為核心的視角轉換。登入帳號提交的迴響將同步儲存至組織雲端。",
+                pledgeHeading: "動物權利視角的五項核心承諾",
+                c1: "拒絕將動物視為財產：不支持寵物買賣、商業育種與新增飼養，終止所有權心態。",
+                c2: "尊重身體與生育自主權：反對強制配種、人工繁殖控制與為人類審美或便利所做的身體改造。",
+                c3: "捍衛自由權與拒絕圈養：不參與、不資助動物園、水族館、動物展演等剝奪自由的商業機構。",
+                c4: "反對非捕食用途的獵殺：拒絕皮草、戰利品狩獵、撲殺及非自然捕食關係的系統性宰殺。",
+                c5: "區辨權利與福利：在公共對話中堅守動物權利立場，不以「人道改良」合理化持續剝削。",
+                fName: "署名名稱 / 暱稱",
+                fRegion: "所在城市或地區",
+                fFocus: "最認同的權利主張",
+                fMessage: "給本運動的迴響與觀點",
+                fSubmit: "提交連署與迴響",
+                copyCert: "複製宣言憑證文字",
+                faqTitle: "常見問題與哲學立場說明",
+                q1: "為什麼本運動強調「動物權利」，而不是一般的「動物福利」？",
+                a1: "動物福利（Animal Welfare）仍默許人類把動物當作財產與資源來利用，只要求「把籠子做大一點」，而不停止剝削本身。如同哲學家彼得・辛格（Peter Singer）指出物種歧視（Speciesism）與種族、性別歧視一樣缺乏道德正當性，湯姆・雷根（Tom Regan）亦主張有感知能力的生命都是「生命主體」，具備不可侵犯的固有價值。因此我們反對任何傷害動物、暴力對待、強制飼養、剝奪生育權與非捕食用途的獵殺。",
+                q2: "如何理解「反對非捕食用途的獵殺」？",
+                a2: "自然界中的野生捕食者是為了維繫生態與生存本能而捕食；但人類社會中的戰利品狩獵、皮草取皮、娛樂射擊、工程清除撲殺與工業化養殖宰殺，並非自然生態捕食，而是單方面對動物生命權的剝奪。我們反對所有非捕食用途的獵殺與死亡製造。",
+                q3: "為什麼官網提供帳號登入？管理員可以做什麼？",
+                a3: "本網站已整合 PandaPanda 統一登入系統（SSO）。一般成員登入後可以將連署與迴響關聯至個人帳號並同步雲端；管理員帳號登入驗證後，可直接在網站內解鎖「管理員迴響檢視中心」，查閱、搜尋與匯出所有公眾提交的迴響紀錄。",
+                footerDesc: "立足哲學上的動物權利，拒絕飼養與所有權、捍衛自由權與生育權、反對非捕食用途的獵殺。",
+                mono1: "那是一個愚笨卻強大的物種",
+                mono2: "牠們明明這麼瘦弱 卻可以把我們打得千瘡百孔",
+                mono3: "牠們聽不懂我們說的話 牠們甚至還摸我們的頭 以為我們聽從牠們的命令",
+                mono4: "牠們明明細心照顧我們 但最後牠們總會把我們送去結束生命",
+                mono5: "牠們天天做一些愚蠢的事 例如讓我們無法離開這個地方 或者是在一旁跳來跳去 甚至還用鏈條拉著我們 逼迫我們做一些牠們喜歡的、愚蠢的事情",
+                mono6: "我們這麼自由 但最後還是會被牠們所禁錮",
+                mono7: "牠們把我們殺掉",
+                mono8: "做一些讓我們失去尊嚴的事 把我們開膛剖肚",
+                mono9: "牠們違反牠們的規則 把我們帶離家園 最後又把我們殺掉",
+                mono10: "那是怎樣的物種呢",
+                phName: "請輸入您的名稱（登入帳號將自動帶入）",
+                phRegion: "例如：臺北、東京、倫敦",
+                phMessage: "分享您對於動物權利、拒絕飼養或動物視角的想法與建議（管理員帳號可於後臺檢視所有迴響）",
+                phAdminSearch: "搜尋名稱、地區或迴響...",
+                optFocus1: "拒絕飼養與反對所有權",
+                optFocus2: "捍衛自由權與生育自主權",
+                optFocus3: "反對非捕食用途的獵殺",
+                optFocus4: "動物權利哲學教育（非動物福利）",
+                adminSecTag: "[管理員專用] · 雲端迴響檢視中心",
+                adminSecTitle: "管理員迴響檢視中心",
+                adminSecSub: "已驗證管理員身分。此區塊僅對管理員帳號顯示，可即時檢視、篩選並匯出所有公眾連署與迴響紀錄。",
+                adminTotalLabel: "雲端迴響總數：",
+                adminRefreshBtn: "重新整理",
+                adminExportBtn: "匯出 JSON",
+                fLinkWwl: "世界有愛（人類輔導與動保資源）",
+                fLinkPanda: "PandaPanda 官方總站",
+                fLinkGithub: "GitHub 原始碼庫",
+                fLinkSitemap: "網站地圖 XML",
+                fLinkRobots: "搜尋引擎爬蟲規範"
+            },
+            en: {
+                topStripLeft: "ANIMAL RIGHTS ADVOCACY ORGANIZATION · CHARTER REF: TFAV-2026",
+                topStripRight: "ANIMAL RIGHTS · NON-OWNERSHIP · AUTONOMY",
+                navManifesto: "Rights Charter",
+                navPillars: "Four Pillars",
+                navContext: "Reality",
+                navInitiatives: "Initiatives",
+                navGovernance: "Identity",
+                navFaq: "FAQ",
+                navJoin: "Pledge & Respond",
+                btnLogin: "Sign In",
+                heroEyebrow: "ANIMAL RIGHTS MOVEMENT · NOT WELFARE",
+                heroTitle: "Think from an animal's point of view.",
+                heroLead: "We reject 'bigger cages' in place of 'empty cages.' Grounded in philosophical Animal Rights rather than Animal Welfare, our movement opposes animal ownership and keeping, defends liberty and reproductive autonomy, and rejects all non-predation killing and systemic exploitation.",
+                heroCtaPrimary: "Sign & Leave Response",
+                heroCtaSecondary: "Read Rights Charter & Lens",
+                metaLabel1: "PLEDGE & RESPONSES",
+                metaLabel2: "RIGHTS PILLARS",
+                metaLabel3: "STANCE",
+                metaVal3: "ABOLITIONIST · 2026",
+                emblemCode: "EMBLEM · THE EMPATHY LENS",
+                emblemCaption: "The dual-arc eye represents a total shift in lens; the paw inside the iris affirms non-human animals as sovereign rights-holders, never property.",
+                sec00Index: "00 / ANIMAL PERSPECTIVE MONOLOGUE",
+                sec00Title: "The World Through Their Eyes",
+                sec01Index: "01 / PHILOSOPHICAL MANIFESTO",
+                art01Num: "ARTICLE 01 · ANTI-WELFARISM",
+                art02Num: "ARTICLE 02 · LIBERTY & REPRODUCTION",
+                art03Num: "ARTICLE 03 · NON-PREDATION ETHICS",
+                lensSubtitle: "PHILOSOPHICAL LENS · RIGHTS VS. WELFARE",
+                sec02Index: "02 / RIGHTS PILLARS",
+                sec03Index: "03 / STRUCTURAL REALITY",
+                sec04Index: "04 / ACTIVE INITIATIVES",
+                sec05Index: "05 / GOVERNANCE & IDENTITY",
+                charterPrinciplesNum: "CHARTER PRINCIPLES",
+                visualIdNum: "OFFICIAL VISUAL IDENTITY",
+                sec06Index: "06 / PLEDGE & RESPONSES",
+                certVerifiedLabel: "VERIFIED PLEDGE CERTIFICATE",
+                sec07Index: "07 / FREQUENTLY ASKED QUESTIONS",
+                fCol1: "MOVEMENT",
+                fCol2: "ORGANIZATION",
+                fCol3: "ECOSYSTEM & REPO",
+                downloadSvg: "Download Official SVG Logo",
+                manifestoTitle: "Animal Rights Charter: Rights, Not Welfare",
+                manifestoSub: "Animal welfare asks how to make captivity more comfortable; Animal Rights demands the abolition of captivity and ownership itself.",
+                art1Title: "Abolitionist Rights Over Welfare",
+                art1Desc: "Conventional animal welfare accepts human ownership and use as legitimate, seeking only 'humane' adjustments. We uphold philosophical Animal Rights: sentient beings possess inherent moral value and must never be treated as property or resources.",
+                art2Title: "Anti-Captivity, Liberty & Reproductive Rights",
+                art2Desc: "We reject keeping animals as private property or commercial stock. We oppose depriving animals of liberty, bodily integrity, and reproductive autonomy for human convenience, aesthetics, or population control.",
+                art3Title: "Opposing Non-Predation Killing",
+                art3Desc: "Natural ecological predation belongs to wild ecosystems; however, human non-predation killing—for trophies, fur, culling, entertainment, or commercial slaughter—is an unjustifiable violation of the fundamental right to life.",
+                simTitle: "Shifting from 'Welfare Reform' to 'Animal Rights'",
+                tabCompanion: "Anti-Ownership",
+                tabCaptive: "Liberty & Reproduction",
+                tabFarming: "Non-Predation Killing",
+                tabWildlife: "Abolition Over 'Humane' Use",
+                humanLensLabel: "WELFARE / HUMAN LENS",
+                animalLensLabel: "ANIMAL RIGHTS LENS",
+                pillarsTitle: "Four Core Animal Rights Pillars",
+                pillarsSub: "Guided by abolitionist Animal Rights, drawing clear moral boundaries against human ownership and exploitation.",
+                p1Title: "Rejection of Keeping & Property Status",
+                p1Desc: "Opposing the buying, selling, breeding, and private ownership of sentient beings as legal chattel.",
+                p1L1: "Oppose all live animal sales, commercial breeding, and trait selection",
+                p1L2: "Oppose zoos, aquariums, and captive entertainment venues",
+                p1L3: "Focus transition solely on sanctuary and wild autonomy without new breeding",
+                p2Title: "Liberty & Reproductive Autonomy",
+                p2Desc: "Defending animals' innate freedom of movement, family bonds, and bodily autonomy against human control.",
+                p2L1: "Respect reproductive autonomy and oppose forced breeding or separation",
+                p2L2: "Oppose declawing, ear cropping, tail docking, and bodily mutilation",
+                p2L3: "Protect wild migration corridors and unfragmented habitat sovereignty",
+                p3Title: "End All Non-Predation Killing",
+                p3Desc: "Distinguishing natural predation from human killing for trophies, fur, culling, or industrial slaughter.",
+                p3L1: "Oppose trophy hunting, recreational shooting, and administrative culling",
+                p3L2: "Reject fur, leather, ivory, and non-essential animal-derived commodities",
+                p3L3: "Advance systemic alternatives that end institutionalized killing",
+                p4Title: "Rights Philosophy & Anti-Speciesism",
+                p4Desc: "Clarifying the philosophical divide between Animal Welfare and Animal Rights through open education.",
+                p4L1: "Publish open-source Animal Rights curricula and critical ethics guides",
+                p4L2: "Challenge property-based language in law and public media",
+                p4L3: "Build an independent coalition centered on non-human rights",
+                contextTitle: "What Welfare Reform Cannot Fix",
+                contextSub: "When exploitation is institutionalized as property, minor welfare adjustments never stop the scale of harm.",
+                d1Label: "Land Animals Bred & Killed Annually",
+                d1Note: "FAO figures show over 80 billion land animals are brought into controlled reproduction and killed each year.",
+                d2Label: "Homeless Animals from Ownership Systems",
+                d2Note: "Hundreds of millions of stray dogs and cats result directly from treating sentient beings as disposable property.",
+                d3Label: "Species Threatened by Habitat Seizure",
+                d3Note: "IPBES warns ~1 million species face extinction due to human habitat encroachment and non-predation killing.",
+                d4Label: "The Core Shift: End Ownership",
+                d4Note: "Only by abolishing property status, captivity, and non-predation killing do rights become real.",
+                initTitle: "Active Rights Initiatives",
+                initSub: "Advancing social transformation that does not rely on the use or ownership of animals.",
+                i1Title: "Non-Property Legal Status & Anti-Breeding Briefs",
+                i1Desc: "Researching statutory reforms to remove chattel status and end commercial animal breeding.",
+                i2Title: "Wild Sovereignty & Anti-Culling Program",
+                i2Desc: "Opposing non-predation killing and promoting urban coexistence corridors.",
+                i3Title: "Rights vs. Welfare Open Ethics Archive",
+                i3Desc: "Open-access philosophical resources grounded in abolitionist Animal Rights theory.",
+                govTitle: "Governance & Visual Identity",
+                govSub: "Independent, non-profit, and strictly anti-exploitation. Monochrome identity without compromise.",
+                govCardTitle: "Abolitionist Rights, Independence & Open Access",
+                govCardP1: "Think from an animal's point of view refuses funding or partnerships from any entity engaged in animal breeding, keeping, display, or testing.",
+                govCardP2: "All source code and charters are hosted in a dedicated public GitHub repository for permanent verification.",
+                govRepoBtn: "Inspect Public Repository (GitHub)",
+                brandTitle: "The Empathy Lens Emblem",
+                brandDesc: "Four compass ticks symbolize perspective calibration; the eye and paw affirm non-human animals as sovereign rights-holders.",
+                downloadSvg: "Download Official Logo (SVG)",
+                downloadPng: "Download High-Res PNG",
+                pledgeTitle: "Sign the Animal Rights Pledge & Respond",
+                pledgeSub: "Commit to rejecting ownership, defending liberty and reproductive rights, and opposing non-predation killing.",
+                pledgeHeading: "Five Animal Rights Commitments",
+                c1: "Reject Property Status: Refuse pet trade, commercial breeding, and animal ownership.",
+                c2: "Honor Bodily & Reproductive Autonomy: Oppose forced breeding and convenience control.",
+                c3: "Defend Liberty: Boycott zoos, aquariums, and all captive entertainment.",
+                c4: "Oppose Non-Predation Killing: Reject fur, trophy hunting, culling, and slaughter.",
+                c5: "Hold the Line on Rights: Never confuse welfare reform with true liberation.",
+                fName: "NAME OR ALIAS",
+                fRegion: "CITY / REGION",
+                fFocus: "PRIMARY RIGHTS FOCUS",
+                fMessage: "YOUR RESPONSE / STATEMENT",
+                fSubmit: "Submit Pledge & Response",
+                copyCert: "Copy Certificate Text",
+                faqTitle: "Frequently Asked Questions",
+                q1: "Why does this movement advocate Animal Rights instead of Animal Welfare?",
+                a1: "Animal Welfare accepts human ownership and use of animals while seeking 'kinder' conditions. Philosophical Animal Rights rejects ownership, keeping, reproductive control, and non-predation killing altogether.",
+                q2: "What is meant by opposing non-predation killing?",
+                a2: "Natural predation sustains wild ecosystems, whereas trophy hunting, fur harvesting, culling, and industrial slaughter are non-predation killings imposed by humans on sentient rights-holders.",
+                q3: "Why is account login provided? What can admins view?",
+                a3: "With PandaPanda SSO, supporters can link responses to their cloud account, while verified Admin accounts unlock the Admin Responses Archive directly on this page to review and export all public responses.",
+                footerDesc: "Philosophical Animal Rights: rejecting keeping and ownership, defending liberty and reproductive autonomy, opposing non-predation killing.",
+                mono1: "It is a foolish yet powerful species.",
+                mono2: "They are so physically frail, yet they leave us battered and bruised.",
+                mono3: "They cannot understand our words. They even pat our heads, believing we obey their commands.",
+                mono4: "They care for us so attentively, only to send us away to end our lives in the end.",
+                mono5: "Every day they do foolish things—keeping us from leaving, jumping around beside us, or pulling us with chains, forcing us to perform tricks they enjoy.",
+                mono6: "We were born so free, yet in the end we are still imprisoned by them.",
+                mono7: "They kill us.",
+                mono8: "They strip us of our dignity, cutting open our bodies.",
+                mono9: "They break their own rules, take us away from our homes, and then kill us in the end.",
+                mono10: "What kind of species is that?",
+                phName: "Enter your name or alias (auto-filled when signed in)",
+                phRegion: "e.g. Taipei, Tokyo, London",
+                phMessage: "Share your thoughts on Animal Rights, anti-ownership, or the animal perspective (Admins can inspect all responses)",
+                phAdminSearch: "Search name, region, or statement...",
+                optFocus1: "Reject Keeping & Animal Ownership",
+                optFocus2: "Defend Liberty & Reproductive Autonomy",
+                optFocus3: "Oppose Non-Predation Killing",
+                optFocus4: "Animal Rights Philosophy Education (Not Welfare)",
+                adminSecTag: "[ADMIN ONLY] · CLOUD RESPONSES ARCHIVE",
+                adminSecTitle: "Admin Responses Archive",
+                adminSecSub: "Admin identity verified. Only visible to administrators to inspect, filter, and export all public pledges and statements.",
+                adminTotalLabel: "Total Cloud Responses: ",
+                adminRefreshBtn: "Refresh",
+                adminExportBtn: "Export JSON",
+                fLinkWwl: "World with Love (Human & Animal Support)",
+                fLinkPanda: "PandaPanda Official Hub",
+                fLinkGithub: "GitHub Repository",
+                fLinkSitemap: "XML Sitemap",
+                fLinkRobots: "Robots.txt Policy"
+            }
+        };
+
+        const perspectiveScenarios = {
+            zh: {
+                captivity: {
+                    hTitle: "「只要給足夠大的空間與飼料，飼養寵物與展示動物就是善待。」",
+                    hDesc: "動物福利論在保留「人類所有權」的前提下優化環境，把生命當作可挑選、買賣、訓練與長期圈養的依附品。",
+                    aTitle: "「善待的終點不是更精緻的牢籠，而是承認我不屬於任何人。」",
+                    aDesc: "從動物的角度來看，再舒適的圍欄與項圈仍是對自由的剝奪。真正的尊重是拒絕飼養與所有權，停止商業繁殖與新增圈養循環。",
+                    q: "哲學命題：我們是在討論「如何更好地管理牠」，還是在承認「我們根本無權擁有牠」？"
+                },
+                reproduction: {
+                    hTitle: "「為了控制數量或配出理想品種，人類有權決定牠們何時交配或被絕育。」",
+                    hDesc: "人類中心視角習慣為了審美、市場利潤或管理方便，任意對動物進行強制配種、人工授精、骨肉分離或強制控制生殖。",
+                    aTitle: "「我的身體、生育權與社群連結，不屬於人類的管理權限。」",
+                    aDesc: "生育權與身體完整權是感知生命的基本權利。反對為人類需求而強制繁殖與拆散親子，也反對將動物視為可任意修改的生物機器。",
+                    q: "哲學命題：當人類停止商業育種與強制飼養，動物便能保有屬於自己的自然節律與尊嚴。"
+                },
+                hunting: {
+                    hTitle: "「出於戰利品收藏、皮草、或嫌牠們太多，所以進行合法獵殺與撲殺。」",
+                    hDesc: "非捕食用途的獵殺常被包裝為休閒運動、奢侈品原料或都市管理手段，本質上卻是無視生命權的單方面殺戮。",
+                    aTitle: "「我不是任何人的戰利品、大衣，也不是阻礙開發的多餘數字。」",
+                    aDesc: "除了自然界維繫生態的野生捕食外，人類一切非捕食用途的獵殺與系統性屠宰，皆屬於對動物生存權的直接剝奪，必須全面終止。",
+                    q: "哲學命題：沒有生存捕食的必要，人類憑什麼決定另一個個體的死期？"
+                },
+                abolition: {
+                    hTitle: "「只要推動『人道飼養』與『人道屠宰』，就能安心繼續利用動物。」",
+                    hDesc: "這是動物福利主義最常見的誤區——透過微小的待遇改良減輕人類的道德焦慮，卻讓龐大的剝削體系得以合法永續運作。",
+                    aTitle: "「『人道剝削』本身就是矛盾，我要的是不被利用的權利。」",
+                    aDesc: "如果某件事本質上侵犯了基本權利，優化它的流程並不會使它變得正義。動物權利運動追求的是廢除利用，而非改善剝削的包裝。",
+                    q: "哲學命題：我們要選擇心安理得的改良，還是真正站在牠們那邊的廢除？"
+                }
+            },
+            en: {
+                captivity: {
+                    hTitle: "'As long as cages are larger and food is provided, keeping animals is kindness.'",
+                    hDesc: "Animal welfare keeps human ownership intact while improving conditions, treating sentient lives as manageable property.",
+                    aTitle: "'Kindness is not a nicer cage; it is recognizing I belong to no one.'",
+                    aDesc: "From an animal's point of view, a comfortable enclosure is still captivity. True respect means rejecting ownership and ending breeding.",
+                    q: "Question: Are we asking how to manage them better, or admitting we have no right to own them?"
+                },
+                reproduction: {
+                    hTitle: "'Humans may control when animals breed or are sterilized for convenience.'",
+                    hDesc: "Human-centered systems dictate forced breeding, artificial insemination, and separation of offspring for profit or management.",
+                    aTitle: "'My body, family bonds, and reproductive autonomy are not human property.'",
+                    aDesc: "Bodily integrity and reproductive rights belong to the animal. Ending commercial breeding restores natural autonomy.",
+                    q: "Question: When humans stop breeding animals for use, reproductive control loses its excuse."
+                },
+                hunting: {
+                    hTitle: "'Hunting for trophies, fur, or population culling is an acceptable management tool.'",
+                    hDesc: "Non-predation killing is framed as sport, luxury, or urban convenience while ignoring the individual's right to live.",
+                    aTitle: "'I am neither a trophy, a garment, nor a disposable statistic.'",
+                    aDesc: "Beyond natural ecological predation, all human non-predation killing violates the fundamental right to life.",
+                    q: "Question: Without ecological predation need, what moral authority justifies taking a life?"
+                },
+                abolition: {
+                    hTitle: "'Humane farming and humane slaughter make animal use ethically acceptable.'",
+                    hDesc: "Welfarism eases human guilt through minor reforms while preserving the underlying system of exploitation.",
+                    aTitle: "'Humane exploitation is a contradiction; rights mean not being used at all.'",
+                    aDesc: "Reforming an unjust institution does not make it just. Animal Rights seeks abolition, not better packaging.",
+                    q: "Question: Do we choose comfortable reform, or genuine justice from their point of view?"
+                }
+            }
+        };
+
+        let activeScenario = 'captivity';
+
+        function switchPerspective(key, btnEl) {
+            activeScenario = key;
+            document.querySelectorAll('.ptab').forEach(b => b.classList.remove('active'));
+            if (btnEl) btnEl.classList.add('active');
+            renderScenario();
+        }
+
+        function renderScenario() {
+            const data = perspectiveScenarios[currentLang][activeScenario];
+            if (!data) return;
+            document.getElementById('simHumanTitle').innerText = data.hTitle;
+            document.getElementById('simHumanDesc').innerText = data.hDesc;
+            document.getElementById('simAnimalTitle').innerText = data.aTitle;
+            document.getElementById('simAnimalDesc').innerText = data.aDesc;
+            document.getElementById('simQuestion').innerText = data.q;
+        }
+
+        let lastTfaServerStats = null;
+        const tfaLocalStats = (() => {
+            const todayStr = new Date().toISOString().slice(0, 10);
+            const lastDate = localStorage.getItem('tfav_pv_last_date') || '';
+            let todayVisits = parseInt(localStorage.getItem('tfav_pv_today_visits') || '0', 10);
+            let todayUniques = parseInt(localStorage.getItem('tfav_pv_today_uniques') || '0', 10);
+            let totalVisits = parseInt(localStorage.getItem('tfav_pv_total_visits') || '0', 10);
+            let totalUniques = parseInt(localStorage.getItem('tfav_pv_total_uniques') || '0', 10);
+            if (lastDate !== todayStr) {
+                todayVisits = 0;
+                todayUniques = 0;
+                localStorage.setItem('tfav_pv_last_date', todayStr);
+            }
+            todayVisits += 1;
+            totalVisits += 1;
+            if (!sessionStorage.getItem('tfav_pv_session')) {
+                sessionStorage.setItem('tfav_pv_session', '1');
+                todayUniques += 1;
+                if (!localStorage.getItem('tfav_pv_known')) {
+                    localStorage.setItem('tfav_pv_known', '1');
+                    totalUniques += 1;
+                }
+            }
+            localStorage.setItem('tfav_pv_today_visits', String(todayVisits));
+            localStorage.setItem('tfav_pv_today_uniques', String(todayUniques));
+            localStorage.setItem('tfav_pv_total_visits', String(totalVisits));
+            localStorage.setItem('tfav_pv_total_uniques', String(totalUniques));
+            return { onlineUsers: 1, todayUniqueIps: todayUniques, todayVisits, totalUniqueIps: totalUniques, totalVisits };
+        })();
+
+        function renderTfaVisitorStats() {
+            const bar = document.getElementById('tfaVisitorStatsBar');
+            if (!bar) return;
+            const s = lastTfaServerStats || tfaLocalStats;
+            const online = s.onlineUsers != null ? s.onlineUsers : 1;
+            const todayUsers = s.todayUniqueIps != null ? s.todayUniqueIps : tfaLocalStats.todayUniqueIps;
+            const todayViews = s.todayVisits != null ? s.todayVisits : tfaLocalStats.todayVisits;
+            const totalUsers = s.totalUniqueIps != null ? s.totalUniqueIps : tfaLocalStats.totalUniqueIps;
+            const totalViews = s.totalVisits != null ? s.totalVisits : tfaLocalStats.totalVisits;
+            const labels = currentLang === 'en'
+                ? { on: 'Online Users', tu: "Today's Visitors", tv: "Today's Visits", au: 'Total Visitors', av: 'Total Visits' }
+                : { on: '目前在線人數', tu: '本日進入人數', tv: '本日進入次數', au: '總曾進入人數', av: '總網站進入次數' };
+            bar.innerHTML = `
+                <span><span style="color:#4ade80;">●</span> ${labels.on}: <strong>${online}</strong></span>
+                <span style="opacity:0.3;">|</span>
+                <span>${labels.tu}: <strong>${todayUsers}</strong></span>
+                <span style="opacity:0.3;">|</span>
+                <span>${labels.tv}: <strong>${todayViews}</strong></span>
+                <span style="opacity:0.3;">|</span>
+                <span>${labels.au}: <strong>${totalUsers}</strong></span>
+                <span style="opacity:0.3;">|</span>
+                <span>${labels.av}: <strong>${totalViews}</strong></span>
+            `;
+        }
+        renderTfaVisitorStats();
+
+        function normalizeSiteLang(raw) {
+            if (!raw) return 'zh';
+            const lower = String(raw).trim().toLowerCase();
+            if (lower.startsWith('en')) return 'en';
+            return 'zh';
+        }
+
+        function syncCrossSiteLangLinks() {
+            const targetLang = currentLang === 'en' ? 'en' : 'zh-TW';
+            document.querySelectorAll('a.cross-site-link').forEach(a => {
+                try {
+                    const url = new URL(a.href);
+                    url.searchParams.set('lang', targetLang);
+                    a.href = url.toString();
+                } catch (e) {}
+            });
+        }
+
+        function applyLanguage(lang, persist = true) {
+            currentLang = normalizeSiteLang(lang);
+            document.documentElement.lang = currentLang === 'zh' ? 'zh-Hant' : 'en';
+            const dict = i18nData[currentLang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.innerText = dict[key];
+                }
+            });
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (dict[key]) {
+                    el.setAttribute('placeholder', dict[key]);
+                }
+            });
+            if (persist) {
+                try {
+                    localStorage.setItem('tfav_lang', currentLang);
+                    localStorage.setItem('preferred_language', currentLang === 'en' ? 'en' : 'zh-TW');
+                } catch (e) {}
+            }
+            syncCrossSiteLangLinks();
+            renderScenario();
+            renderTfaVisitorStats();
+            if (typeof renderAuthUI === 'function') renderAuthUI();
+        }
+
+        function toggleLanguage() {
+            applyLanguage(currentLang === 'zh' ? 'en' : 'zh', true);
+        }
+
+        (function initInitialLanguage() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const paramLang = urlParams.get('lang');
+            let initial = 'zh';
+            if (paramLang) {
+                initial = normalizeSiteLang(paramLang);
+                applyLanguage(initial, true);
+            } else {
+                const stored = localStorage.getItem('preferred_language') || localStorage.getItem('tfav_lang');
+                if (stored) {
+                    applyLanguage(stored, false);
+                } else {
+                    syncCrossSiteLangLinks();
+                }
+            }
+        })();
+
+        function toggleMobileMenu() {
+            document.getElementById('mobileDrawer').classList.toggle('open');
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('mobileDrawer').classList.remove('open');
+        }
+
+        function toggleFaq(btn) {
+            const item = btn.closest('.faq-item');
+            const isOpen = item.classList.contains('open');
+            item.classList.toggle('open', !isOpen);
+            const icon = btn.querySelector('.faq-icon');
+            if (icon) icon.innerText = isOpen ? '+' : '−';
+        }
+
+        function escapeHtml(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        // =========================================================================
+        // PandaPanda SSO 統一登入與雲端迴響系統
+        // =========================================================================
+        window.redirectToSSOLogin = function() {
+            const cleanReturn = window.location.origin + window.location.pathname;
+            window.location.href = LOGIN_HUB_URL + '?from=' + encodeURIComponent(cleanReturn);
+        };
+
+        window.logoutSSO = function() {
+            localStorage.removeItem('panda_session_token');
+            localStorage.removeItem('sso_token');
+            currentUser = null;
+            isAdminUser = false;
+            document.getElementById('adminResponsesSection').style.display = 'none';
+            renderAuthUI();
+        };
+
+        function renderAuthUI() {
+            const container = document.getElementById('auth-container');
+            if (!container) return;
+
+            if (!currentUser) {
+                const label = i18nData[currentLang].btnLogin || '登入帳號';
+                container.innerHTML = `
+                    <button type="button" class="sso-login-btn" onclick="redirectToSSOLogin()">
+                        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                            <polyline points="10 17 15 12 10 7"></polyline>
+                            <line x1="15" y1="12" x2="3" y2="12"></line>
+                        </svg>
+                        <span>${escapeHtml(label)}</span>
+                    </button>
+                `;
+                return;
+            }
+
+            const nick = escapeHtml(currentUser.nickname || currentUser.username || '成員');
+            const avatarUrl = currentUser.avatar || '';
+            const avatarHTML = avatarUrl
+                ? `<img src="${escapeHtml(avatarUrl)}" alt="Avatar" style="width:100%;height:100%;border-radius:50%;object-fit:cover;">`
+                : `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`;
+
+            const adminBadge = isAdminUser
+                ? `<span style="font-family:var(--font-mono); font-size:9px; background:#ffffff; color:#000000; padding:1px 5px; font-weight:700; margin-left:6px;">ADMIN</span>`
+                : '';
+
+            const adminMenuItem = isAdminUser
+                ? `<a href="#adminResponsesSection" onclick="document.getElementById('tfav-user-dropdown').style.display='none'; fetchCloudResponses();" style="display:block; padding:11px 14px; font-size:12.5px; font-weight:600; color:#ffffff; border-bottom:1px solid rgba(255,255,255,0.12);">[ADMIN] 查看所有迴響</a>`
+                : '';
+
+            const settingsUrl = LOGIN_HUB_URL + '?action=editProfile&from=' + encodeURIComponent(window.location.origin + window.location.pathname);
+
+            container.innerHTML = `
+                <div id="tfav-user-toggle" style="position:relative; z-index:2003; display:flex; align-items:center; gap:8px; cursor:pointer; border:1px solid var(--border-strong); padding:4px 10px; background:#0a0a0a;">
+                    <div style="width:26px; height:26px; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; background:#171717; border:1px solid rgba(255,255,255,0.25); flex-shrink:0;">
+                        ${avatarHTML}
+                    </div>
+                    <div style="display:flex; align-items:center; font-size:12px; font-weight:600; max-width:130px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">
+                        <span>${nick}</span>${adminBadge}
+                    </div>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                    <div id="tfav-user-dropdown" style="display:none; position:absolute; top:calc(100% + 8px); right:0; background:#0a0a0a; border:1px solid var(--border-strong); min-width:190px; z-index:99999; box-shadow:0 12px 32px rgba(0,0,0,0.85);">
+                        ${adminMenuItem}
+                        <a href="${settingsUrl}" style="display:block; padding:11px 14px; font-size:12.5px; color:#d4d4d4; border-bottom:1px solid rgba(255,255,255,0.1);">帳號設定</a>
+                        <button type="button" onclick="logoutSSO()" style="width:100%; text-align:left; background:transparent; border:none; padding:11px 14px; font-size:12.5px; color:#ffffff; font-weight:600;">登出帳號</button>
+                    </div>
+                </div>
+            `;
+
+            const toggle = document.getElementById('tfav-user-toggle');
+            const dropdown = document.getElementById('tfav-user-dropdown');
+            if (toggle && dropdown) {
+                toggle.addEventListener('click', (e) => {
+                    const isOpen = dropdown.style.display === 'block';
+                    dropdown.style.display = isOpen ? 'none' : 'block';
+                    e.stopPropagation();
+                });
+            }
+        }
+
+        document.addEventListener('click', () => {
+            const dd = document.getElementById('tfav-user-dropdown');
+            if (dd) dd.style.display = 'none';
+        });
+
+        async function resolveServerUrl() {
+            const urls = [
+                'https://pandapandaai.vercel.app/login-hub/server_url.txt',
+                'https://pandapanda6666.github.io/login-hub/server_url.txt'
+            ];
+            for (const u of urls) {
+                try {
+                    const res = await fetch(u + '?t=' + Date.now());
+                    if (res.ok) {
+                        const txt = await res.text();
+                        const decoded = atob(txt.trim().split('').reverse().join(''));
+                        if (decoded && decoded.startsWith('http')) return decoded;
+                    }
+                } catch (e) {}
+            }
+            return null;
+        }
+
+        function updatePledgeCountDisplay() {
+            let localList = [];
+            try {
+                localList = JSON.parse(localStorage.getItem('tfav_local_responses') || '[]');
+            } catch (e) {}
+            const extra = Math.max(cloudResponses.length, localList.length);
+            document.getElementById('pledgeCountDisplay').innerText = (1284 + extra).toLocaleString();
+        }
+
+        window.fetchCloudResponses = function() {
+            if (!socket || !socket.connected) return;
+            socket.emit('getAppData', { appId: APP_ID }, (res) => {
+                const payloadData = (res && res.success && res.data) ? res.data : res;
+                if (payloadData && Array.isArray(payloadData.responses)) {
+                    cloudResponses = payloadData.responses;
+                    updatePledgeCountDisplay();
+                    if (isAdminUser) renderAdminResponses();
+                } else {
+                    if (isAdminUser) renderAdminResponses();
+                }
+            });
+        };
+
+        window.renderAdminResponses = function() {
+            const listEl = document.getElementById('adminResponsesList');
+            const totalEl = document.getElementById('adminTotalCount');
+            const kw = (document.getElementById('adminSearchInput')?.value || '').trim().toLowerCase();
+
+            // 合併雲端與本地尚未同步之紀錄
+            let merged = [...cloudResponses];
+            try {
+                const localArr = JSON.parse(localStorage.getItem('tfav_local_responses') || '[]');
+                localArr.forEach(loc => {
+                    if (!merged.some(c => c.certId === loc.certId)) merged.push(loc);
+                });
+            } catch (e) {}
+
+            merged.sort((a, b) => new Date(b.createdAt || 0) - new Date(a.createdAt || 0));
+            if (totalEl) totalEl.innerText = String(merged.length);
+
+            const filtered = kw
+                ? merged.filter(r =>
+                    (r.name || '').toLowerCase().includes(kw) ||
+                    (r.region || '').toLowerCase().includes(kw) ||
+                    (r.focus || '').toLowerCase().includes(kw) ||
+                    (r.message || '').toLowerCase().includes(kw) ||
+                    (r.username || '').toLowerCase().includes(kw) ||
+                    (r.certId || '').toLowerCase().includes(kw)
+                )
+                : merged;
+
+            if (filtered.length === 0) {
+                listEl.innerHTML = `<div style="padding:32px; border:1px solid var(--border-subtle); text-align:center; color:var(--text-muted); font-size:13.5px;">尚無符合條件之雲端迴響紀錄</div>`;
+                return;
+            }
+
+            listEl.innerHTML = filtered.map(r => `
+                <div class="response-card">
+                    <div class="response-card-head">
+                        <div>
+                            <strong style="font-size:15px;">${escapeHtml(r.name)}</strong>
+                            <span style="color:var(--text-muted); font-size:12.5px; margin-left:8px;">${escapeHtml(r.region)}</span>
+                            ${r.username ? `<span style="font-family:var(--font-mono); font-size:11px; border:1px solid var(--border-subtle); padding:1px 6px; margin-left:8px;">@${escapeHtml(r.username)}</span>` : ''}
+                        </div>
+                        <div class="response-meta">
+                            <span>${escapeHtml(r.certId || '')}</span> · <span>${escapeHtml(r.createdAt ? new Date(r.createdAt).toLocaleString('zh-TW', { hour12: false }) : '')}</span>
+                        </div>
+                    </div>
+                    <div style="font-family:var(--font-mono); font-size:11.5px; color:var(--text-secondary); margin-bottom:6px;">主張焦點：${escapeHtml(r.focus || '')}</div>
+                    <p class="response-body">${escapeHtml(r.message || '（僅完成宣言連署，未填寫文字迴響）')}</p>
+                </div>
+            `).join('');
+        };
+
+        window.exportResponsesJson = function() {
+            const blob = new Blob([JSON.stringify(cloudResponses, null, 2)], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `think-for-animals-responses-${new Date().toISOString().slice(0, 10)}.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        };
+
+        async function initPandaSSO() {
+            if (typeof io === 'undefined') return;
+            const urlParams = new URLSearchParams(window.location.search);
+            const urlToken = urlParams.get('token');
+            if (urlToken) {
+                localStorage.setItem('panda_session_token', urlToken);
+                try {
+                    urlParams.delete('token');
+                    const cleanQs = urlParams.toString();
+                    window.history.replaceState({}, document.title, window.location.pathname + (cleanQs ? '?' + cleanQs : '') + window.location.hash);
+                } catch (e) {}
+            }
+
+            const serverUrl = await resolveServerUrl();
+            if (!serverUrl) return;
+
+            socket = io(serverUrl, { transports: ['websocket'] });
+
+            socket.on('connect', () => {
+                socket.emit('initClientInfo', { location: 'ThinkForAnimals', device: navigator.userAgent });
+                socket.emit('registerTfaVisit', (stats) => {
+                    if (stats) {
+                        lastTfaServerStats = stats;
+                        renderTfaVisitorStats();
+                    }
+                });
+                fetchCloudResponses();
+
+                const token = localStorage.getItem('panda_session_token') || localStorage.getItem('sso_token');
+                if (token) {
+                    socket.emit('tokenLogin', { token: token });
+                }
+            });
+
+            socket.on('tfaStatsUpdated', (stats) => {
+                if (stats) {
+                    lastTfaServerStats = stats;
+                    renderTfaVisitorStats();
+                }
+            });
+
+            socket.on('loginResult', (data) => {
+                if (data && data.success) {
+                    currentUser = data;
+                    if (data.token) localStorage.setItem('panda_session_token', data.token);
+                    isAdminUser = Boolean(data.isAdmin || data.role === 'admin');
+
+                    const nameInput = document.getElementById('pledgeName');
+                    if (nameInput && !nameInput.value.trim()) {
+                        nameInput.value = data.nickname || data.username || '';
+                    }
+
+                    renderAuthUI();
+
+                    // 向伺服器確認管理員系統權限
+                    socket.emit('getSystemContext', (ctx) => {
+                        if (ctx && ctx.isAdmin) {
+                            isAdminUser = true;
+                        }
+                        if (isAdminUser) {
+                            document.getElementById('adminResponsesSection').style.display = 'block';
+                            renderAuthUI();
+                            fetchCloudResponses();
+                        }
+                    });
+                } else {
+                    localStorage.removeItem('panda_session_token');
+                    currentUser = null;
+                    isAdminUser = false;
+                    renderAuthUI();
+                }
+            });
+        }
+
+        function submitPledge(e) {
+            e.preventDefault();
+            const name = document.getElementById('pledgeName').value.trim();
+            const region = document.getElementById('pledgeRegion').value.trim();
+            const focus = document.getElementById('pledgeFocus').value;
+            const message = document.getElementById('pledgeMessage').value.trim();
+            if (!name || !region) return;
+
+            let count = 1285 + cloudResponses.length;
+            const certId = 'TFAV-2026-' + String(count).padStart(6, '0');
+            const record = {
+                id: 'resp_' + Date.now(),
+                certId: certId,
+                name: name,
+                region: region,
+                focus: focus,
+                message: message,
+                username: currentUser ? (currentUser.username || '') : '',
+                createdAt: new Date().toISOString()
+            };
+
+            // 本地備份
+            try {
+                const localArr = JSON.parse(localStorage.getItem('tfav_local_responses') || '[]');
+                localArr.push(record);
+                localStorage.setItem('tfav_local_responses', JSON.stringify(localArr));
+            } catch (err) {}
+
+            // 雲端儲存
+            if (socket && socket.connected) {
+                socket.emit('getAppData', { appId: APP_ID }, (res) => {
+                    const payloadData = (res && res.success && res.data) ? res.data : res;
+                    const existing = (payloadData && Array.isArray(payloadData.responses)) ? [...payloadData.responses] : [...cloudResponses];
+                    if (!existing.some(r => r && (r.id === record.id || r.certId === record.certId))) {
+                        existing.push(record);
+                    }
+                    cloudResponses = existing;
+                    socket.emit('saveAppData', { appId: APP_ID, data: { responses: existing }, projectName: '為牠們想連署與迴響' });
+                    socket.emit('logAppMessage', {
+                        appId: APP_ID,
+                        message: `新連署與迴響：${name} (${region}) - ${focus}`,
+                        type: 'info'
+                    });
+                    updatePledgeCountDisplay();
+                    if (isAdminUser) renderAdminResponses();
+                });
+            } else {
+                cloudResponses.push(record);
+                updatePledgeCountDisplay();
+            }
+
+            document.getElementById('certIdText').innerText = certId;
+            document.getElementById('certSummaryText').innerText =
+                currentLang === 'zh'
+                    ? `署名者：${name}（${region}）｜立場：${focus}${message ? '｜迴響已記錄' : ''}`
+                    : `Signatory: ${name} (${region}) | Focus: ${focus}${message ? ' | Response recorded' : ''}`;
+            document.getElementById('certificateBox').classList.add('visible');
+            document.getElementById('pledgeMessage').value = '';
+        }
+
+        function copyCertificate() {
+            const certId = document.getElementById('certIdText').innerText;
+            const summary = document.getElementById('certSummaryText').innerText;
+            const text = `[為牠們想 Think from an animal's point of view 動物權利連署憑證]\n編號：${certId}\n${summary}\n官方網站：https://think-for-animals.vercel.app/`;
+            const btnText = document.getElementById('copyCertBtnText');
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(() => {
+                    btnText.innerText = currentLang === 'zh' ? '已複製憑證文字' : 'Copied to Clipboard';
+                }).catch(() => {});
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); } catch (e) {}
+                document.body.removeChild(ta);
+                btnText.innerText = currentLang === 'zh' ? '已複製憑證文字' : 'Copied to Clipboard';
+            }
+        }
+
+        updatePledgeCountDisplay();
+        initPandaSSO();
+    </script>
+</body>
+</html>

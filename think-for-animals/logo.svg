@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <rect width="120" height="120" rx="16" fill="#000000"/>
+  <!-- Outer precision organizational seal -->
+  <circle cx="60" cy="60" r="50" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Compass / perspective tick marks -->
+  <line x1="60" y1="6" x2="60" y2="14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="106" x2="60" y2="114" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="6" y1="60" x2="14" y2="60" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="106" y1="60" x2="114" y2="60" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Eye contour representing Point of View -->
+  <path d="M16 60 C30 34, 90 34, 104 60 C90 86, 30 86, 16 60 Z" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round" fill="#000000"/>
+  <!-- Iris -->
+  <circle cx="60" cy="60" r="20" fill="#FFFFFF"/>
+  <!-- Negative-space animal paw inside the iris (seeing through their perspective) -->
+  <ellipse cx="60" cy="64.5" rx="6.8" ry="5.5" fill="#000000"/>
+  <ellipse cx="50.5" cy="55.5" rx="2.3" ry="3.2" transform="rotate(-18 50.5 55.5)" fill="#000000"/>
+  <ellipse cx="56.5" cy="51.2" rx="2.2" ry="3.4" transform="rotate(-6 56.5 51.2)" fill="#000000"/>
+  <ellipse cx="63.5" cy="51.2" rx="2.2" ry="3.4" transform="rotate(6 63.5 51.2)" fill="#000000"/>
+  <ellipse cx="69.5" cy="55.5" rx="2.3" ry="3.2" transform="rotate(18 69.5 55.5)" fill="#000000"/>
+</svg>

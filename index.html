@@ -36,7 +36,7 @@
         "動物解放", "動物保護", "動保資源", "為牠們想"
       ],
       "sameAs": [
-        "https://think-for-animals.vercel.app/",
+        "./think-for-animals/",
         "https://pandapandaai.vercel.app/"
       ]
     }
@@ -350,7 +350,7 @@
                 <a href="#animal-rights" data-i18n="navAnimalRights">溫柔推廣動物權利</a>
                 <a href="#animal-protection" data-i18n="navAnimalProtect">動物保護與救援</a>
                 <a href="#kindness-wall" data-i18n="navWall">暖心留言牆</a>
-                <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" style="color:var(--accent-warm);" data-i18n="navTfa">為牠們想官網</a>
+                <a href="./think-for-animals/" target="_blank" rel="noopener" class="cross-site-link" style="color:var(--accent-warm);" data-i18n="navTfa">為牠們想官網</a>
                 <button type="button" class="btn-lang" onclick="toggleLang()" id="langBtn">English</button>
             </nav>
         </div>
@@ -368,7 +368,7 @@
                     </p>
                     <div class="cta-row">
                         <a href="#human-support" class="btn-primary" data-i18n="heroCtaHuman">尋找心理輔導與求助專線</a>
-                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm cross-site-link" data-i18n="heroCtaTfa">前往「為牠們想」動物權利官網</a>
+                        <a href="./think-for-animals/" target="_blank" rel="noopener" class="btn-warm cross-site-link" data-i18n="heroCtaTfa">前往「為牠們想」動物權利官網</a>
                     </div>
                 </div>
                 <aside class="hero-card">
@@ -492,7 +492,7 @@
                         </p>
                     </div>
                     <div style="display:flex; justify-content:flex-end; flex-wrap:wrap; gap:10px;">
-                        <a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="btn-warm cross-site-link" style="background:#FAF6EE; color:#214E3A;" data-i18n="tfaBannerBtn">
+                        <a href="./think-for-animals/" target="_blank" rel="noopener" class="btn-warm cross-site-link" style="background:#FAF6EE; color:#214E3A;" data-i18n="tfaBannerBtn">
                             前往「為牠們想」官網
                         </a>
                     </div>
@@ -593,7 +593,7 @@
                 <div>
                     <div class="footer-title" data-i18n="fLinks">理念連結與友站</div>
                     <ul class="footer-links">
-                        <li><a href="https://think-for-animals.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkTfa">為牠們想（動物權利官網）</a></li>
+                        <li><a href="./think-for-animals/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkTfa">為牠們想（動物權利官網）</a></li>
                         <li><a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener" class="cross-site-link" data-i18n="fLinkPanda">PandaPanda 官方總站</a></li>
                         <li><a href="./sitemap.xml" data-i18n="fLinkSitemap">網站地圖 Sitemap</a></li>
                         <li><a href="./robots.txt" data-i18n="fLinkRobots">搜尋引擎爬蟲規範</a></li>
@@ -858,6 +858,18 @@
             `).join('');
         }
 
+        function showCloudStatus(msg) {
+            let el = document.getElementById('cloudStatusText');
+            if (!el) {
+                el = document.createElement('p');
+                el.id = 'cloudStatusText';
+                el.style.cssText = 'font-size:13px;color:var(--text-muted);margin:8px 0;';
+                const list = document.getElementById('warmNotesList');
+                if (list && list.parentNode) list.parentNode.insertBefore(el, list);
+            }
+            el.textContent = msg;
+        }
+
         function submitWarmNote(e) {
             e.preventDefault();
             const name = document.getElementById('warmName').value.trim();
@@ -872,6 +884,9 @@
             warmNotes.unshift(note);
             if (socket && socket.connected) {
                 socket.emit('saveAppData', { appId: APP_ID, data: { notes: warmNotes.slice(0, 40) }, projectName: '世界有愛暖心留言' });
+                showCloudStatus('');
+            } else {
+                showCloudStatus('雲端連線尚未建立，留言已先保存在這台裝置，連線恢復後再送出一次即可同步。');
             }
             document.getElementById('warmMessage').value = '';
             renderWarmNotes();
@@ -893,9 +908,13 @@
                     }
                 } catch (e) {}
             }
-            if (!serverUrl) return;
+            if (!serverUrl) { showCloudStatus('目前無法連線雲端留言，顯示的是這台裝置保存的留言。'); return; }
             socket = io(serverUrl, { transports: ['websocket', 'polling'] });
+            socket.on('connect_error', () => {
+                showCloudStatus('目前無法連線雲端留言，顯示的是這台裝置保存的留言。');
+            });
             socket.on('connect', () => {
+                showCloudStatus('');
                 socket.emit('getAppData', { appId: APP_ID }, (res) => {
                     const d = (res && res.success && res.data) ? res.data : res;
                     if (d && Array.isArray(d.notes) && d.notes.length > 0) {
