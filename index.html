@@ -16,7 +16,14 @@
     <meta property="og:title" content="世界有愛 World with Love | 心理輔導資源、反霸凌反暴力與溫柔動物權利推廣">
     <meta property="og:description" content="讓每一個感到孤單、受傷或受欺負的生命都能找到溫暖的支持；從人類輔導資源到守護動物權利，讓世界少一點傷害，多一點愛。">
     <meta property="og:url" content="https://world-with-love.vercel.app/">
-    <meta property="og:image" content="https://world-with-love.vercel.app/logo.svg">
+    <meta property="og:image" content="https://world-with-love.vercel.app/think-for-animals/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="世界有愛 World with Love">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="世界有愛 World with Love | 心理輔導資源、反霸凌暴力與溫柔動物權利推廣">
+    <meta name="twitter:description" content="心理輔導與反霸凌求助專線、反暴力支持資源，並以溫柔視角推廣動物權利。子站「為牠們想」談動物權利。">
+    <meta name="twitter:image" content="https://world-with-love.vercel.app/think-for-animals/og-image.png">
     <meta property="og:locale" content="zh_TW">
 
     <link rel="icon" type="image/svg+xml" href="./logo.svg">
@@ -26,18 +33,29 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "世界有愛 World with Love",
-      "url": "https://world-with-love.vercel.app/",
-      "description": "彙整臺灣人類心理輔導專線、反霸凌與反暴力支持資源，並以溫柔視角推廣動物權利與動物保護資源。",
-      "keywords": [
-        "世界有愛", "輔導", "輔導資源", "霸凌", "暴力", "歧視", "歧視傷害",
-        "物種歧視", "動物", "動物權利", "傷害動物", "彼得辛格", "湯姆雷根",
-        "動物解放", "動物保護", "動保資源", "為牠們想"
-      ],
-      "sameAs": [
-        "./think-for-animals/",
-        "https://pandapandaai.vercel.app/"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://world-with-love.vercel.app/#website",
+          "name": "世界有愛",
+          "alternateName": "World with Love",
+          "url": "https://world-with-love.vercel.app/",
+          "inLanguage": "zh-TW",
+          "description": "彙整臺灣心理輔導專線、反霸凌與反暴力支持資源，並以溫柔視角推廣動物權利；子站「為牠們想」談動物權利。",
+          "publisher": { "@id": "https://world-with-love.vercel.app/#organization" },
+          "hasPart": [
+            { "@type": "WebSite", "name": "為牠們想", "alternateName": "Think from an animal's point of view", "url": "https://world-with-love.vercel.app/think-for-animals/" }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://world-with-love.vercel.app/#organization",
+          "name": "世界有愛",
+          "alternateName": "World with Love",
+          "url": "https://world-with-love.vercel.app/",
+          "logo": "https://world-with-love.vercel.app/logo.svg",
+          "sameAs": ["https://pandapandaai.vercel.app/"]
+        }
       ]
     }
     </script>
@@ -361,10 +379,10 @@
         <section class="hero">
             <div class="container hero-box">
                 <div>
-                    <div class="eyebrow" data-i18n="heroEyebrow">反對暴力、霸凌與歧視傷害 · 守護每個生命</div>
+                    <div class="eyebrow" data-i18n="heroEyebrow">世界有愛 World with Love · 反對暴力、霸凌與歧視傷害 · 守護每個生命</div>
                     <h1 data-i18n="heroTitle">當世界少一點傷害，就會多一點愛。</h1>
                     <p data-i18n="heroDesc">
-                        無論你現在正經歷情緒低潮、校園或職場霸凌、家庭暴力或歧視對待，你都不必獨自承受。我們在這裡為你整理最即時可靠的心理輔導資源；同時，也邀請你把這份溫柔延伸到不會說話的非人類動物身上——不傷害、不強迫，讓世界對每個生命都多一分善意。
+                        「世界有愛」（World with Love）是彙整心理輔導資源、反霸凌與反暴力支持，並推廣動物權利的非營利網站，子站「為牠們想」專談動物權利。無論你現在正經歷情緒低潮、校園或職場霸凌、家庭暴力或歧視對待，你都不必獨自承受。我們在這裡為你整理最即時可靠的心理輔導資源；同時，也邀請你把這份溫柔延伸到不會說話的非人類動物身上——不傷害、不強迫，讓世界對每個生命都多一分善意。
                     </p>
                     <div class="cta-row">
                         <a href="#human-support" class="btn-primary" data-i18n="heroCtaHuman">尋找心理輔導與求助專線</a>
@@ -602,7 +620,7 @@
             </div>
             <div class="stats-bar">
                 <div id="wwlStatsText">正在載入進入統計...</div>
-                <div>&copy; 2026 世界有愛 World with Love · 反對暴力、霸凌與物種歧視</div>
+                <div>&copy; 2026 世界有愛 World with Love · 反對暴力、霸凌與物種歧視<br>版權所有：<a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener">PandaPanda的AI日常 https://pandapandaai.vercel.app</a></div>
             </div>
         </div>
     </footer>
@@ -623,9 +641,9 @@
                 navAnimalProtect: '動物保護與救援',
                 navWall: '暖心留言牆',
                 navTfa: '為牠們想官網',
-                heroEyebrow: '反對暴力、霸凌與歧視傷害 · 守護每個生命',
+                heroEyebrow: '世界有愛 World with Love · 反對暴力、霸凌與歧視傷害 · 守護每個生命',
                 heroTitle: '當世界少一點傷害，就會多一點愛。',
-                heroDesc: '無論你現在正經歷情緒低潮、校園或職場霸凌、家庭暴力或歧視對待，你都不必獨自承受。我們在這裡為你整理最即時可靠的心理輔導資源；同時，也邀請你把這份溫柔延伸到不會說話的非人類動物身上——不傷害、不強迫，讓世界對每個生命都多一分善意。',
+                heroDesc: '「世界有愛」（World with Love）是彙整心理輔導資源、反霸凌與反暴力支持，並推廣動物權利的非營利網站，子站「為牠們想」專談動物權利。無論你現在正經歷情緒低潮、校園或職場霸凌、家庭暴力或歧視對待，你都不必獨自承受。我們在這裡為你整理最即時可靠的心理輔導資源；同時，也邀請你把這份溫柔延伸到不會說話的非人類動物身上——不傷害、不強迫，讓世界對每個生命都多一分善意。',
                 heroCtaHuman: '尋找心理輔導與求助專線',
                 heroCtaTfa: '前往「為牠們想」動物權利官網',
                 heroCardTitle: '在這裡，你可以找到',

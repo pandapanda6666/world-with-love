@@ -15,7 +15,7 @@
         var sp = new URLSearchParams(window.location.search);
         var isBot = /bot|googlebot|bingbot|slurp|duckduckbot|baiduspider|yandexbot/i.test(navigator.userAgent || '');
         if (h === 'pandapanda6666.github.io' && !sp.has('stay') && !sp.has('legacy') && !isBot) {
-            window.location.replace('https://think-for-animals.vercel.app/' + window.location.search + window.location.hash);
+            window.location.replace('https://world-with-love.vercel.app/think-for-animals/' + window.location.search + window.location.hash);
         }
     })();
     </script>
@@ -25,7 +25,7 @@
     <meta property="og:site_name" content="為牠們想 Think from an animal's point of view">
     <meta property="og:title" content="為牠們想 Think from an animal's point of view | 動物權利官方運動網站">
     <meta property="og:description" content="不是優化籠子，而是拆毀籠子。以哲學動物權利為核心，主張拒絕飼養、不剝奪生育權與自由權、反對非捕食用途的獵殺。">
-    <meta property="og:url" content="https://think-for-animals.vercel.app/">
+    <meta property="og:url" content="https://world-with-love.vercel.app/think-for-animals/">
     <meta property="og:image" content="https://world-with-love.vercel.app/think-for-animals/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -51,10 +51,10 @@
       "@graph": [
         {
           "@type": "Organization",
-          "@id": "https://think-for-animals.vercel.app/#organization",
+          "@id": "https://world-with-love.vercel.app/think-for-animals/#organization",
           "name": "為牠們想 Think from an animal's point of view",
           "alternateName": ["TFAV", "Think from an animal's point of view Movement", "為牠們想動物權利運動"],
-          "url": "https://think-for-animals.vercel.app/",
+          "url": "https://world-with-love.vercel.app/think-for-animals/",
           "logo": {
             "@type": "ImageObject",
             "url": "https://world-with-love.vercel.app/think-for-animals/logo-512.png",
@@ -69,11 +69,11 @@
         },
         {
           "@type": "WebSite",
-          "@id": "https://think-for-animals.vercel.app/#website",
-          "url": "https://think-for-animals.vercel.app/",
+          "@id": "https://world-with-love.vercel.app/think-for-animals/#website",
+          "url": "https://world-with-love.vercel.app/think-for-animals/",
           "name": "為牠們想 Think from an animal's point of view 官方運動網站",
           "publisher": {
-            "@id": "https://think-for-animals.vercel.app/#organization"
+            "@id": "https://world-with-love.vercel.app/think-for-animals/#organization"
           },
           "inLanguage": ["zh-Hant", "en"]
         }
@@ -1793,6 +1793,7 @@
                 <span>ANIMAL RIGHTS MOVEMENT · THINK-FOR-ANIMALS.VERCEL.APP</span>
             </div>
         </div>
+    <div style="text-align:center; padding:16px; font-size:13px;">版權所有：<a href="https://pandapandaai.vercel.app/" target="_blank" rel="noopener">PandaPanda的AI日常 https://pandapandaai.vercel.app</a> · <a href="https://world-with-love.vercel.app/">世界有愛 World with Love</a></div>
     </footer>
 
     <script>
@@ -2683,7 +2684,7 @@
         function copyCertificate() {
             const certId = document.getElementById('certIdText').innerText;
             const summary = document.getElementById('certSummaryText').innerText;
-            const text = `[為牠們想 Think from an animal's point of view 動物權利連署憑證]\n編號：${certId}\n${summary}\n官方網站：https://think-for-animals.vercel.app/`;
+            const text = `[為牠們想 Think from an animal's point of view 動物權利連署憑證]\n編號：${certId}\n${summary}\n官方網站：https://world-with-love.vercel.app/think-for-animals/`;
             const btnText = document.getElementById('copyCertBtnText');
 
             if (navigator.clipboard && window.isSecureContext) {
