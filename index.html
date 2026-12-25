@@ -267,6 +267,8 @@
         }
         .card h3 { margin: 0; font-size: 18px; color: #1F2A22; }
         .card p { margin: 0; font-size: 14.5px; color: var(--text-muted); }
+        .reading-title { margin: 40px 0 16px; font-size: 21px; }
+        #animal-rights .grid-3 + .philosophy-banner { margin-top: 32px; }
         .pill-btn {
             display: inline-flex;
             align-items: center;
@@ -281,7 +283,10 @@
             color: var(--accent-green);
             transition: background 0.2s;
         }
-        .pill-btn:hover { background: var(--bg-soft-green); }
+        .call-row { display: flex; flex-wrap: wrap; gap: 8px; }
+        .pill-call { background: var(--accent-green); border-color: var(--accent-green); color: #fff; font-variant-numeric: tabular-nums; }
+        .pill-call:hover { background: #214E3A; }
+        .pill-btn:not(.pill-call):hover { background: var(--bg-soft-green); }
 
         /* 哲學與為牠們想推廣盒 */
         .philosophy-banner {
@@ -464,7 +469,6 @@
                             <h3 data-i18n="h6Title">衛生福利部免費心理諮商方案</h3>
                             <p data-i18n="h6Desc">提供符合資格的青壯年與學生族群免費心理諮商次數，或可聯繫各縣市社區心理衛生中心預約專業輔導資源。</p>
                         </div>
-                        <a href="https://dep.mohw.gov.tw/DOMHAOH/mp-107.html" target="_blank" rel="noopener" class="pill-btn">前往衛福部心理健康資源</a>
                     </article>
                 </div>
             </div>
@@ -502,6 +506,45 @@
                     </div>
                 </div>
 
+                <h3 class="reading-title" data-i18n="rsTitle">更多動物權利資源</h3>
+                <div class="grid-3">
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="rs1Title">臺灣為什麼要談動物權</h3>
+                            <p data-i18n="rs1Desc">關懷生命協會收錄的文章，鮑家慶撰寫。說明動物權和動物福利、自然保育有什麼不同。</p>
+                        </div>
+                        <a href="https://www.lca.org.tw/article/992" target="_blank" rel="noopener" class="pill-btn" data-i18n="rs1Btn">閱讀文章</a>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="rs2Title">動物權與動物福利</h3>
+                            <p data-i18n="rs2Desc">錢永祥撰寫的動物倫理入門，從「怎麼對待動物有沒有對錯」談起。</p>
+                        </div>
+                        <a href="https://www.lca.org.tw/article/1005" target="_blank" rel="noopener" class="pill-btn" data-i18n="rs2Btn">閱讀文章</a>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="rs3Title">動物倫理 Animal Ethics</h3>
+                            <p data-i18n="rs3Desc">介紹物種歧視、動物的感受力和利益，也談野外動物的處境。簡體中文。</p>
+                        </div>
+                        <a href="https://www.animal-ethics.org/zh/" target="_blank" rel="noopener" class="pill-btn" data-i18n="rs3Btn">前往網站</a>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="rs4Title">動物權利手冊</h3>
+                            <p data-i18n="rs4Desc">台灣團體 ANIMOSA 整理的常見問答，談飲食、皮草、動物實驗和動物表演。2009 年的內容，健康與營養的說法請另外查證。</p>
+                        </div>
+                        <a href="https://animosa-tw.blogspot.com/2009/03/blog-post_10.html" target="_blank" rel="noopener" class="pill-btn" data-i18n="rs4Btn">閱讀手冊</a>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="rs5Title">動物的道德地位</h3>
+                            <p data-i18n="rs5Desc">史丹佛哲學百科的條目，整理物種歧視、感受力和動物利益的各種論點。英文。</p>
+                        </div>
+                        <a href="https://plato.stanford.edu/entries/moral-animal/" target="_blank" rel="noopener" class="pill-btn" data-i18n="rs5Btn">閱讀條目</a>
+                    </article>
+                </div>
+
                 <div class="philosophy-banner">
                     <div>
                         <h3 data-i18n="tfaBannerTitle">深入了解動物權利哲學：為牠們想</h3>
@@ -523,9 +566,9 @@
             <div class="container">
                 <div class="section-head">
                     <span class="section-tag" data-i18n="sec3Tag">ANIMAL PROTECTION &amp; RESCUE RESOURCES</span>
-                    <h2 class="section-title" data-i18n="sec3Title">保護動物與救援通報資源</h2>
+                    <h2 class="section-title" data-i18n="sec3Title">動物需要幫忙，現在找誰</h2>
                     <p class="section-sub" data-i18n="sec3Sub">
-                        當你看見動物遭受虐待、故意傷害、非法捕獸鋏或需要緊急救傷時，以下資源能協助你及時為無法發聲的牠們伸出援手。
+                        當你看見動物遭受虐待、故意傷害、非法捕獸鋏或需要緊急救傷時，直接打這些電話求助。受傷的動物先不要餵食或碰觸，打電話問清楚再處理。
                     </p>
                 </div>
 
@@ -536,23 +579,64 @@
                             <h3 data-i18n="ap1Title">全國動物保護專線</h3>
                             <p data-i18n="ap1Desc">24 小時全臺統一動保通報專線，可直接轉接至所在地縣市動物保護主管機關，通報虐待、傷害動物或緊急動物救援。</p>
                         </div>
-                        <a href="tel:1959" class="pill-btn">撥打 1959</a>
+                        <a href="tel:1959" class="pill-btn" data-i18n="ap1Btn">撥打 1959</a>
                     </article>
 
                     <article class="card">
                         <div>
-                            <h3 data-i18n="ap2Title">台灣防止虐待動物協會 (TSPCA)</h3>
-                            <p data-i18n="ap2Desc">協助調查不當飼養與動物受虐案件、推動動物保護法修法與生命教育，提供受虐案件通報與民眾諮詢管道。</p>
+                            <h3 data-i18n="ph1Title">動物正在被傷害</h3>
+                            <p data-i18n="ph1Desc">先確保自己安全，錄影蒐證，打 110 報警，再打 1959 通報動保機關。</p>
                         </div>
-                        <a href="https://www.spca.org.tw/" target="_blank" rel="noopener" class="pill-btn">前往 TSPCA 官網</a>
+                        <div class="call-row"><a href="tel:110" class="pill-btn pill-call">110</a></div>
                     </article>
-
                     <article class="card">
                         <div>
-                            <h3 data-i18n="ap3Title">野生動物救傷與 110 警政通報</h3>
-                            <p data-i18n="ap3Desc">若遇見受傷野生動物，可聯繫農業部生物多樣性研究所野生動物急救站或各縣市野鳥學會；若正在發生刻意傷害動物的現行暴力行為，請立即錄影蒐證並撥打 110 與 1959。</p>
+                            <h3 data-i18n="ph2Title">舉報不當飼養或虐待</h3>
+                            <p data-i18n="ph2Desc">台灣防止虐待動物協會有調查員追蹤案件，約三個工作天內聯絡你。協會沒有公權力，緊急情況請打 110 或 1959。</p>
                         </div>
-                        <a href="https://wra.tbri.gov.tw/" target="_blank" rel="noopener" class="pill-btn">野生動物急救站資訊</a>
+                        <div class="call-row"><a href="https://www.spca.org.tw/work/investigations" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph2Btn">查看怎麼報案</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph3Title">海豚、鯨魚、海龜擱淺</h3>
+                            <p data-i18n="ph3Desc">打 118 海巡專線，或打給中華鯨豚協會。不要把動物推回海裡。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:118" class="pill-btn pill-call">118</a><a href="tel:0928539977" class="pill-btn pill-call">0928-539-977</a><a href="https://www.whale.org.tw/portal_a1.php?owner_num=a1_561146&amp;button_num=a1" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph3Btn">看處理流程</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph4Title">受傷野生動物・中部</h3>
+                            <p data-i18n="ph4Desc">野生動物急救站（南投集集），轉分機 700 或 725，假日也有人值班，救治不收費。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:0492761331" class="pill-btn pill-call">049-2761331</a><a href="https://www.tbri.gov.tw/WRRC/" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph4Btn">急救站網站</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph5Title">受傷野生動物・東部</h3>
+                            <p data-i18n="ph5Desc">野灣非營利野生動物醫院（台東池上），每天 08:00–17:00。網頁有各地區的救援單位。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:089862368" class="pill-btn pill-call">089-862368</a><a href="tel:0972799053" class="pill-btn pill-call">0972-799053</a><a href="https://www.wildonetaiwan.org/rescue" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph5Btn">看救援流程</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph6Title">受傷野生動物・南部</h3>
+                            <p data-i18n="ph6Desc">屏東科技大學保育類野生動物收容中心的救傷專線。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:087740387" class="pill-btn pill-call">08-7740387</a><a href="https://ptrc.npust.edu.tw/%e6%8b%be%e7%8d%b2%e9%87%8e%e7%94%9f%e5%8b%95%e7%89%a9%e8%99%95%e7%90%86%e6%96%b9%e5%bc%8f/" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph6Btn">看處理方式</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph7Title">受傷野鳥・台北</h3>
+                            <p data-i18n="ph7Desc">台北鳥會野鳥救傷中心，週一到週五 12:00–20:00。需要自己把鳥送過去，其他時間打 1959。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:0287328891" class="pill-btn pill-call">02-8732-8891</a><a href="https://www.wbst.org.tw/ambulance-birds" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph7Btn">我撿到鳥怎麼辦</a></div>
+                    </article>
+                    <article class="card">
+                        <div>
+                            <h3 data-i18n="ph8Title">受傷野生動物・桃園</h3>
+                            <p data-i18n="ph8Desc">桃園鳥會野生動物診所，平日 10:00–18:00；平日晚上和假日打手機，最晚到 21:00。</p>
+                        </div>
+                        <div class="call-row"><a href="tel:033695685" class="pill-btn pill-call">03-3695685</a><a href="tel:0978103371" class="pill-btn pill-call">0978-103371</a><a href="https://taoyuanbird.org.tw/non-profit-wildlife-clinic/" target="_blank" rel="noopener" class="pill-btn" data-i18n="ph8Btn">診所網站</a></div>
                     </article>
                 </div>
             </div>
@@ -675,18 +759,54 @@
                 ar2Desc: '哲學家湯姆・雷根（Tom Regan）認為，動物和人類一樣是有意識、有記憶與情感的「生命主體」（Subjects-of-a-life），擁有內在價值與不被當成工具、財產或娛樂品的權利。',
                 ar3Title: '從日常減少傷害開始',
                 ar3Desc: '推廣動物權利不一定只能靠激烈指責，更可以是日常中溫柔的選擇：不把動物當成商品買賣、不強制剝奪牠們的自由與生育權、不支持動物表演，並對任何傷害動物的行為溫柔而堅定地說不。',
+                rsTitle: '更多動物權利資源',
+                rs1Title: '臺灣為什麼要談動物權',
+                rs1Desc: '關懷生命協會收錄的文章，鮑家慶撰寫。說明動物權和動物福利、自然保育有什麼不同。',
+                rs1Btn: '閱讀文章',
+                rs2Title: '動物權與動物福利',
+                rs2Desc: '錢永祥撰寫的動物倫理入門，從「怎麼對待動物有沒有對錯」談起。',
+                rs2Btn: '閱讀文章',
+                rs3Title: '動物倫理 Animal Ethics',
+                rs3Desc: '介紹物種歧視、動物的感受力和利益，也談野外動物的處境。簡體中文。',
+                rs3Btn: '前往網站',
+                rs4Title: '動物權利手冊',
+                rs4Desc: '台灣團體 ANIMOSA 整理的常見問答，談飲食、皮草、動物實驗和動物表演。2009 年的內容，健康與營養的說法請另外查證。',
+                rs4Btn: '閱讀手冊',
+                rs5Title: '動物的道德地位',
+                rs5Desc: '史丹佛哲學百科的條目，整理物種歧視、感受力和動物利益的各種論點。英文。',
+                rs5Btn: '閱讀條目',
                 tfaBannerTitle: '深入了解動物權利哲學：為牠們想',
                 tfaBannerDesc: '如果你認同「不應該只是把籠子做大一點，而是應該尊重動物本身的自由與生命權」，歡迎造訪我們的合作理念網站「為牠們想 Think from an animal\'s point of view」，閱讀完整的哲學對照與連署宣言。',
                 tfaBannerBtn: '前往「為牠們想」官網',
                 sec3Tag: 'ANIMAL PROTECTION & RESCUE RESOURCES',
-                sec3Title: '保護動物與救援通報資源',
-                sec3Sub: '當你看見動物遭受虐待、故意傷害、非法捕獸鋏或需要緊急救傷時，以下資源能協助你及時為無法發聲的牠們伸出援手。',
+                sec3Title: '動物需要幫忙，現在找誰',
+                sec3Sub: '當你看見動物遭受虐待、故意傷害、非法捕獸鋏或需要緊急救傷時，直接打這些電話求助。受傷的動物先不要餵食或碰觸，打電話問清楚再處理。',
                 ap1Title: '全國動物保護專線',
                 ap1Desc: '24 小時全臺統一動保通報專線，可直接轉接至所在地縣市動物保護主管機關，通報虐待、傷害動物或緊急動物救援。',
-                ap2Title: '台灣防止虐待動物協會 (TSPCA)',
-                ap2Desc: '協助調查不當飼養與動物受虐案件、推動動物保護法修法與生命教育，提供受虐案件通報與民眾諮詢管道。',
-                ap3Title: '野生動物救傷與 110 警政通報',
-                ap3Desc: '若遇見受傷野生動物，可聯繫農業部生物多樣性研究所野生動物急救站或各縣市野鳥學會；若正在發生刻意傷害動物的現行暴力行為，請立即錄影蒐證並撥打 110 與 1959。',
+                ap1Btn: '撥打 1959',
+                ph1Title: '動物正在被傷害',
+                ph1Desc: '先確保自己安全，錄影蒐證，打 110 報警，再打 1959 通報動保機關。',
+                ph2Title: '舉報不當飼養或虐待',
+                ph2Desc: '台灣防止虐待動物協會有調查員追蹤案件，約三個工作天內聯絡你。協會沒有公權力，緊急情況請打 110 或 1959。',
+                ph2Btn: '查看怎麼報案',
+                ph3Title: '海豚、鯨魚、海龜擱淺',
+                ph3Desc: '打 118 海巡專線，或打給中華鯨豚協會。不要把動物推回海裡。',
+                ph3Btn: '看處理流程',
+                ph4Title: '受傷野生動物・中部',
+                ph4Desc: '野生動物急救站（南投集集），轉分機 700 或 725，假日也有人值班，救治不收費。',
+                ph4Btn: '急救站網站',
+                ph5Title: '受傷野生動物・東部',
+                ph5Desc: '野灣非營利野生動物醫院（台東池上），每天 08:00–17:00。網頁有各地區的救援單位。',
+                ph5Btn: '看救援流程',
+                ph6Title: '受傷野生動物・南部',
+                ph6Desc: '屏東科技大學保育類野生動物收容中心的救傷專線。',
+                ph6Btn: '看處理方式',
+                ph7Title: '受傷野鳥・台北',
+                ph7Desc: '台北鳥會野鳥救傷中心，週一到週五 12:00–20:00。需要自己把鳥送過去，其他時間打 1959。',
+                ph7Btn: '我撿到鳥怎麼辦',
+                ph8Title: '受傷野生動物・桃園',
+                ph8Desc: '桃園鳥會野生動物診所，平日 10:00–18:00；平日晚上和假日打手機，最晚到 21:00。',
+                ph8Btn: '診所網站',
                 sec4Tag: 'WARMTH & ENCOURAGEMENT WALL',
                 sec4Title: '留下給彼此與動物們的一句暖心話',
                 sec4Sub: '一句溫柔的支持，可能正好接住正在撐著某個難關的人，也能為守護動物權利匯聚更多善意。',
@@ -745,18 +865,54 @@
                 ar2Desc: 'Philosopher Tom Regan argued that animals are conscious "subjects-of-a-life" with memories, emotions, and inherent value—never mere tools, property, or entertainment.',
                 ar3Title: 'Reducing Harm in Everyday Choices',
                 ar3Desc: 'Advocating for Animal Rights does not require harshness—it can begin with gentle daily choices: refusing to buy or sell animals as commodities, respecting their liberty, and saying no to animal harm.',
+                rsTitle: 'More animal rights resources',
+                rs1Title: 'Why Taiwan Should Talk About Animal Rights',
+                rs1Desc: 'An article by 鮑家慶 on how animal rights differs from animal welfare and conservation. In Chinese.',
+                rs1Btn: 'Read the article',
+                rs2Title: 'Animal Rights and Animal Welfare',
+                rs2Desc: 'An introduction to animal ethics by 錢永祥, starting from whether there is a right and wrong way to treat animals. In Chinese.',
+                rs2Btn: 'Read the article',
+                rs3Title: 'Animal Ethics',
+                rs3Desc: 'Covers speciesism, sentience, the interests of animals, and animals living in the wild. This link opens the Chinese edition.',
+                rs3Btn: 'Visit the site',
+                rs4Title: 'Animal Rights Handbook',
+                rs4Desc: 'Common questions about food, fur, experiments and entertainment, collected by the Taiwanese group ANIMOSA. Written in 2009, so please verify its health claims. In Chinese.',
+                rs4Btn: 'Read the handbook',
+                rs5Title: 'The Moral Status of Animals',
+                rs5Desc: 'The Stanford Encyclopedia of Philosophy entry on speciesism, sentience and the interests of animals.',
+                rs5Btn: 'Read the entry',
                 tfaBannerTitle: 'Explore Abolitionist Animal Rights: Think For Animals',
                 tfaBannerDesc: 'If you agree we should not merely build bigger cages, but respect animals\' freedom and right to life, visit our partner initiative Think from an animal\'s point of view.',
                 tfaBannerBtn: 'Visit Think For Animals',
                 sec3Tag: 'ANIMAL PROTECTION & RESCUE RESOURCES',
                 sec3Title: 'Animal Protection & Emergency Rescue',
-                sec3Sub: 'When you witness animal abuse, intentional harm, illegal traps, or an injured animal needing rescue, these channels help you speak up for them.',
+                sec3Sub: 'When you witness animal abuse, intentional harm, illegal traps, or an injured animal needing rescue, call these numbers for help. Do not feed or touch an injured animal until you have asked.',
                 ap1Title: 'National Animal Protection Hotline (1959)',
                 ap1Desc: '24/7 unified animal protection hotline connecting directly to local authorities for reporting abuse, cruelty, or urgent rescue.',
-                ap2Title: 'Taiwan SPCA (TSPCA)',
-                ap2Desc: 'Investigates animal cruelty and improper keeping cases, promotes animal protection legislation, and offers public reporting support.',
-                ap3Title: 'Wildlife Rescue & 110 Police Reporting',
-                ap3Desc: 'Contact wildlife rescue centers for injured wild animals; if intentional violence against an animal is actively occurring, record evidence safely and call 110 and 1959.',
+                ap1Btn: 'Call 1959',
+                ph1Title: 'An animal is being hurt right now',
+                ph1Desc: 'Stay safe, record evidence, call the police on 110, then report to 1959.',
+                ph2Title: 'Report neglect or cruelty',
+                ph2Desc: 'Taiwan SPCA investigators follow up on cases and contact you within about three working days. They have no legal powers, so call 110 or 1959 in an emergency.',
+                ph2Btn: 'How to report',
+                ph3Title: 'Stranded dolphins, whales or turtles',
+                ph3Desc: 'Call the coast guard on 118, or the Taiwan Cetacean Society. Do not push the animal back into the sea.',
+                ph3Btn: 'What to do',
+                ph4Title: 'Injured wildlife, central Taiwan',
+                ph4Desc: 'Wildlife Rescue Station in Jiji, Nantou. Extension 700 or 725. Staffed on holidays, free of charge.',
+                ph4Btn: 'Station website',
+                ph5Title: 'Injured wildlife, eastern Taiwan',
+                ph5Desc: 'WildOne non-profit wildlife hospital in Chishang, Taitung. Daily 08:00–17:00. Its page lists rescue centres by region.',
+                ph5Btn: 'Rescue steps',
+                ph6Title: 'Injured wildlife, southern Taiwan',
+                ph6Desc: 'Rescue line of the wildlife centre at Pingtung University of Science and Technology.',
+                ph6Btn: 'What to do',
+                ph7Title: 'Injured wild birds, Taipei',
+                ph7Desc: 'Wild Bird Society of Taipei rescue centre, Monday to Friday 12:00–20:00. You need to bring the bird in; call 1959 at other times.',
+                ph7Btn: 'I found a bird',
+                ph8Title: 'Injured wildlife, Taoyuan',
+                ph8Desc: 'Wild Bird Society of Taoyuan clinic, weekdays 10:00–18:00. Evenings and holidays, call the mobile number until 21:00.',
+                ph8Btn: 'Clinic website',
                 sec4Tag: 'WARMTH & ENCOURAGEMENT WALL',
                 sec4Title: 'Leave a Kind Word for Humans & Animals',
                 sec4Sub: 'One gentle sentence might hold someone together through a hard day and gather more compassion for Animal Rights.',
